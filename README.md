@@ -35,6 +35,8 @@ python -m smart_traffic inspect --preset turan
 python -m smart_traffic run --preset turan
 ```
 
+Готовые пресеты: `turan` (Улы Дала), `turan-orynbor` (Орынбор), `turan-syganak` (Сыганак).
+
 Если на местности другое число полос, задайте его: `--lanes "Тұран=4" "Ұлы Дала=3"` (в одну сторону, без левой поворотной полосы). Названия пишутся как в карте.
 
 ## Другой перекрёсток

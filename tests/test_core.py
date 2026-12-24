@@ -182,3 +182,9 @@ def test_left_pockets_add_protected_left(tmp_path):
     assert len(widened) == 4
     assert len(signals.stages(after)) == 4
     assert [a.routes for a in after.approaches] == [a.routes for a in before.approaches]
+
+
+def test_left_turn_waits_for_its_own_stage():
+    assert signals.protected_only(["GGgr", "rrGr", "rrrG"]) == ["GGrr", "rrGr", "rrrG"]
+    assert signals.protected_only(["Gg", "rG"]) == ["Gr", "rG"]
+    assert signals.protected_only(["Ggr", "rrG"]) == ["Ggr", "rrG"]  # nothing protects it: keep

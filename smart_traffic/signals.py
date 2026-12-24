@@ -33,12 +33,20 @@ def green_indices(phases: list[Phase]) -> list[int]:
             if "y" not in st.lower() and "g" in st.lower() and dur > ALL_RED_S]
 
 
+def protected_only(states: list[str]) -> list[str]:
+    """Stop yielding turns in stages where they are permissive if another stage protects them.
+
+    Otherwise cars wait in the middle of the junction, and skipping their stage can lock it for good.
+    """
+    protected = {i for st in states for i, s in enumerate(st) if s == "G"}
+    return ["".join("r" if s == "g" and i in protected else s for i, s in enumerate(st)) for st in states]
+
+
 def stages(ix: Intersection) -> list[Stage]:
     through = {(a.id, r[r.index(a.id) + 1]) for a in ix.approaches
                for m, r in a.routes.items() if m == "through"}
     result = []
-    for i in green_indices(ix.phases):
-        state = ix.phases[i][1]
+    for state in protected_only([ix.phases[i][1] for i in green_indices(ix.phases)]):
         serves = any(s in "Gg" and (a.rsplit("_", 1)[0], b.rsplit("_", 1)[0]) in through
                      for s, (a, b) in zip(state, ix.links))
         result.append(Stage(state, MIN_GREEN_THROUGH_S if serves else MIN_GREEN_TURN_S))

@@ -60,6 +60,10 @@ def takeaways(result: dict) -> list[str]:
     """Plain sentences built from the numbers, including the unfavourable ones."""
     out = []
     for mode, cells in result["comparison"].items():
+        left = cells["unserved_veh"]["value"]
+        if left > 0.02 * result["vehicles_per_hour"]:
+            out.append(f"{MODE_RU[mode]}: в модели затор, не проехали {num(left)} машин. "
+                       "Цифры этого режима нельзя использовать для выводов.")
         if mode == "baseline":
             continue
         c = cells["wait_mean_s"]
