@@ -114,8 +114,9 @@ class AdaptiveController:
         det = self.conn.lanearea
         mine = self.lanes[self.cur]
         halted = {x: det.getLastStepHaltingNumber(f"det|{x}") for ls in self.lanes for x in ls - mine}
-        queued = [sum(halted[x] for x in ls - mine) for ls in self.lanes]
-        in_zone = sum(det.getLastStepVehicleNumber(f"det|{x}") for x in mine)
+        # The busiest lane decides, so a full left pocket can compete with several through lanes.
+        queued = [max((halted[x] for x in ls - mine), default=0) for ls in self.lanes]
+        in_zone = max(det.getLastStepVehicleNumber(f"det|{x}") for x in mine)
         args = (self.cur, self.green, queued, in_zone, self.red, self.stages, self.p)
         nxt = choose_stage(*args)
         if nxt != self.cur and self.bus and self.held < self.p.bus_extension and any(

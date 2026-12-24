@@ -9,32 +9,83 @@ import subprocess
 import sys
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import sumolib
 
 from . import pipeline, report
 from .demand import COUNT_COLUMNS
-from .network import Intersection, Preset, build_demo, build_osm, describe
+from .network import (DEFAULT_SPEED_KMH, Intersection, Preset, add_left_pockets, apply_lanes, build_demo,
+                      build_osm, describe)
 from .signals import default_greens, stages
 
 PRESETS = {
     "demo": Preset("Учебный перекрёсток (не реальный)"),
+    "turan": Preset("Туран / Улы Дала", (71.3870, 51.0950, 71.4030, 51.1052),
+                    (("Тұран", "Туран"), ("Ұлы Дала", "Улы Дала")),
+                    (("Тұран", 3), ("Ұлы Дала", 2))),
 }
 
 
-def load(args: argparse.Namespace) -> tuple[Intersection, str]:
+def load(args: argparse.Namespace) -> tuple[Intersection, str, list[str]]:
     work = Path(args.out) / "network"
     preset = PRESETS[args.preset]
     if not args.osm and preset.bbox is None:
-        return describe(build_demo(work)), preset.title
+        return describe(build_demo(work)), preset.title, []
     osm = Path(args.osm or f"maps/{args.preset}.osm")
     if not osm.exists():
         raise ValueError(f"no map file {osm}; run: python -m smart_traffic fetch --preset {args.preset}")
     streets = tuple((s,) for s in args.streets) if args.streets else preset.streets
-    ix = describe(build_osm(osm, work), streets, args.tls)
+    forced = {}
+    for item in args.lanes or []:
+        name, _, count = item.rpartition("=")
+        if not name or not count.isdigit() or not 1 <= int(count) <= 8:
+            raise ValueError(f"--lanes expects NAME=NUMBER, got {item!r}")
+        forced[name] = int(count)
+    work.mkdir(parents=True, exist_ok=True)
+    assumed = dict(preset.lanes)
+    changed = apply_lanes(osm, work / "map.osm", assumed, forced)
+    net = build_osm(work / "map.osm", work)
+    ix = describe(net, streets, args.tls)
+    pockets: list[str] = []
+    if not args.no_left_pockets:
+        net, pockets = add_left_pockets(net, ix.tls_id, work)
+        ix = describe(net, streets, ix.tls_id)
+    notes = [f"Число полос в одну сторону задано флагом --lanes: {n}, {v}." for n, v in forced.items()]
+    notes += [f"Для части улицы {n} в OpenStreetMap нет числа полос. Принято {v} в одну сторону, "
+              "нужно сверить с местностью." for n, v in assumed.items()
+              if any(n in c for c in changed) and not any(f.lower() in n.lower() for f in forced)]
+    if pockets:
+        notes.append(f"В карте нет отдельных полос для левого поворота. Они добавлены как допущение на подходах: "
+                     f"{len(pockets)}. Вместе с ними появились отдельные фазы левого поворота.")
+    notes.append(f"Где скорость не отмечена, принято {DEFAULT_SPEED_KMH} км/ч. "
+                 "Карта: участники OpenStreetMap, лицензия ODbL.")
     names = " / ".join(sorted({a.street for a in ix.approaches}))
-    return ix, f"Перекрёсток: {names}"
+    return ix, f"Перекрёсток: {names}", notes
+
+
+ROADS = {"motorway", "trunk", "primary", "secondary", "tertiary", "unclassified", "residential", "living_street"}
+
+
+def roads_only(data: bytes) -> bytes:
+    """Keep drivable roads and turn restrictions; drop editor names and everything else."""
+    root = ET.fromstring(data)
+
+    def tags(el: ET.Element) -> dict[str, str]:
+        return {t.get("k", ""): t.get("v", "") for t in el.findall("tag")}
+
+    ways = [w for w in root.findall("way") if tags(w).get("highway", "").removesuffix("_link") in ROADS]
+    used = {nd.get("ref") for w in ways for nd in w.findall("nd")}
+    keep = [n for n in root.findall("node") if n.get("id") in used] + ways
+    keep += [r for r in root.findall("relation") if tags(r).get("type") == "restriction"]
+    out = ET.Element("osm", version="0.6", attribution="OpenStreetMap contributors",
+                     license="http://opendatacommons.org/licenses/odbl/1-0/")
+    for el in keep:
+        for attr in ("user", "uid", "changeset", "timestamp"):
+            el.attrib.pop(attr, None)
+        out.append(el)
+    return ET.tostring(out, encoding="utf-8", xml_declaration=True)
 
 
 def cmd_fetch(args: argparse.Namespace) -> None:
@@ -42,14 +93,10 @@ def cmd_fetch(args: argparse.Namespace) -> None:
     bbox = tuple(map(float, args.bbox.split(","))) if args.bbox else preset.bbox
     if bbox is None or len(bbox) != 4:
         raise ValueError("give --bbox west,south,east,north")
-    w, s, e, n = bbox
-    query = f"[out:xml][timeout:90];(way[highway]({s},{w},{n},{e});>;);out body;"
-    req = urllib.request.Request(args.server, urllib.parse.urlencode({"data": query}).encode(),
-                                 {"User-Agent": "smart-traffic"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        data = resp.read()
-    if b"<osm" not in data[:500]:
-        raise ValueError("the server did not return OSM data")
+    url = f"{args.server}/map?" + urllib.parse.urlencode({"bbox": ",".join(map(str, bbox))}, safe=",")
+    req = urllib.request.Request(url, headers={"User-Agent": "smart-traffic"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = roads_only(resp.read())
     path = Path(args.osm or f"maps/{args.preset}.osm")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
@@ -57,10 +104,11 @@ def cmd_fetch(args: argparse.Namespace) -> None:
 
 
 def cmd_inspect(args: argparse.Namespace) -> None:
-    ix, title = load(args)
+    ix, title, notes = load(args)
     print(f"{title}\nsignal id: {ix.tls_id}\n\napproaches (use these ids in the counts file):")
     for a in ix.approaches:
         print(f"  {a.id}  {a.street}, travelling {a.heading}, {a.lanes} lanes: {', '.join(a.routes)}")
+    print("\n" + "\n".join(notes))
     print("\ngreen stages (order used in the signal plan file):")
     for n, (st, g) in enumerate(zip(stages(ix), default_greens(ix)), 1):
         lanes = {ix.links[i][0].rsplit("_", 1)[0] for i, c in enumerate(st.state) if c == "G"}
@@ -74,7 +122,7 @@ def cmd_inspect(args: argparse.Namespace) -> None:
 
 
 def cmd_run(args: argparse.Namespace) -> None:
-    ix, title = load(args)
+    ix, title, notes = load(args)
     quick = dict(runs=3, train_runs=1, steps=600, warmup=200, rounds=1) if args.demo else dict(
         runs=args.runs, steps=args.steps)
     modes = pipeline.MODES if args.mode == "all" else tuple(dict.fromkeys(("baseline", args.mode)))
@@ -92,6 +140,7 @@ def cmd_run(args: argparse.Namespace) -> None:
                         "поэтому улучшение относительно него не равно улучшению на дороге.")
     warnings.append("Пешеходы не моделируются, для них задан минимальный зелёный 20 с. "
                     "Соседние светофоры не учитываются.")
+    warnings += notes
     if args.demo:
         warnings.append("Быстрая проверка с малым числом прогонов. Для выводов не годится.")
     peaks = ["measured"] if args.counts else (
@@ -123,10 +172,12 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--out", default="out")
         if name == "fetch":
             p.add_argument("--bbox", help="west,south,east,north")
-            p.add_argument("--server", default="https://overpass-api.de/api/interpreter")
+            p.add_argument("--server", default="https://api.openstreetmap.org/api/0.6")
             continue
         p.add_argument("--streets", nargs=2, metavar=("STREET_A", "STREET_B"))
         p.add_argument("--tls", help="exact signal id")
+        p.add_argument("--lanes", nargs="+", metavar="NAME=N", help="lanes per direction, replaces OSM")
+        p.add_argument("--no-left-pockets", action="store_true", help="do not add assumed left-turn lanes")
         if name == "inspect":
             p.add_argument("--counts-template", help="write an empty counts CSV here")
             continue

@@ -70,7 +70,7 @@ def evaluate_peak(ix: Intersection, peak: str, cfg: Config, counts: Path | None 
             params["optimized_greens"] = best
             results["optimized_fixed"] = final(build_plan(stage_list, best))
         if {"adaptive_traci", "adaptive_bus"} & set(cfg.modes):
-            grid = [AdaptiveParams(margin=m, max_green=g) for m, g in product((0, 2, 5, 9), (45, 60, 90))]
+            grid = [AdaptiveParams(margin=m, max_green=g) for m, g in product((0, 1, 2, 4), (30, 45, 60))]
             costs = mean_costs([[pool.submit(run_full, ix, base_plan, rates, s, window, (stage_list, p, False))
                                  for s in train] for p in grid])
             chosen = grid[min(range(len(grid)), key=lambda i: (costs[i], i))]
@@ -78,7 +78,10 @@ def evaluate_peak(ix: Intersection, peak: str, cfg: Config, counts: Path | None 
             for mode, bus in (("adaptive_traci", False), ("adaptive_bus", True)):
                 if mode in cfg.modes:
                     results[mode] = final(base_plan, (stage_list, chosen, bus))
+    fixed = results.get("optimized_fixed")
     return {
+        "vs_fixed": {m: compare(fixed, rs) for m, rs in results.items()
+                     if fixed and m.startswith("adaptive")},
         "peak": peak, "vehicles_per_hour": round(sum(r.veh_h * (r.end - r.start) for r in rates) / window.end),
         "train_seeds": train, "test_seeds": test, "parameters": params,
         "runs": {m: [r.as_dict() for r in rs] for m, rs in results.items()},

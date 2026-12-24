@@ -106,8 +106,8 @@ def choose_stage(cur: int, green_s: int, queued: list[int], in_zone: int, red_s:
                  stage_list: list[Stage], p: AdaptiveParams, hold: bool = False) -> int:
     """Return the stage to run next; equal to `cur` means keep the green.
 
-    queued: vehicles stopped per stage, counting only lanes that `cur` does not serve.
-    in_zone: vehicles still using the current green within detector range.
+    queued: vehicles stopped in the busiest lane of each stage, skipping lanes `cur` serves.
+    in_zone: vehicles in the busiest lane of the current green within detector range.
     hold: a bus is approaching on green and its extension is not used up.
     """
     if green_s < stage_list[cur].min_green:

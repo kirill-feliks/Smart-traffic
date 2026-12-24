@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import subprocess
+import xml.etree.ElementTree as ET
 from collections import deque
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -10,6 +11,7 @@ import sumolib
 
 YELLOW_S = 3
 ALL_RED_S = 2
+DEFAULT_SPEED_KMH = 60  # assumed where OSM has no limit
 UPSTREAM_M = 400.0
 DOWNSTREAM_M = 100.0
 MOVEMENTS = ("through", "left", "right")
@@ -22,6 +24,7 @@ class Preset:
     title: str
     bbox: tuple[float, float, float, float] | None = None  # west, south, east, north
     streets: tuple[tuple[str, ...], ...] = ()
+    lanes: tuple[tuple[str, int], ...] = ()  # assumed lanes per direction where OSM has none
 
 
 @dataclass
@@ -86,6 +89,33 @@ def build_demo(out: Path) -> Path:
     return net
 
 
+def apply_lanes(osm: Path, target: Path, assumed: dict[str, int], forced: dict[str, int]) -> list[str]:
+    """Set lanes per direction by street name. `assumed` fills gaps, `forced` replaces OSM tags.
+
+    Returns the names of streets that were changed.
+    """
+    tree = ET.parse(osm)
+    changed = set()
+    for way in tree.getroot().findall("way"):
+        tags = {t.get("k"): t for t in way.findall("tag")}
+        if "highway" in tags and "maxspeed" not in tags:
+            ET.SubElement(way, "tag", k="maxspeed", v=str(DEFAULT_SPEED_KMH))
+        name = tags["name"].get("v", "") if "name" in tags else ""
+        value = next((n for s, n in forced.items() if s.lower() in name.lower()), None)
+        if value is None and "lanes" not in tags:
+            value = next((n for s, n in assumed.items() if s.lower() in name.lower()), None)
+        if value is None:
+            continue
+        for key, tag in tags.items():
+            if key == "lanes" or key.startswith(("lanes:", "turn:lanes")):
+                way.remove(tag)
+        oneway = "oneway" in tags and tags["oneway"].get("v") in ("yes", "1", "-1")
+        ET.SubElement(way, "tag", k="lanes", v=str(value if oneway else value * 2))
+        changed.add(name)
+    tree.write(target, encoding="utf-8", xml_declaration=True)
+    return sorted(changed)
+
+
 def build_osm(osm: Path, out: Path) -> Path:
     out.mkdir(parents=True, exist_ok=True)
     net = out / "osm.net.xml"
@@ -96,6 +126,59 @@ def build_osm(osm: Path, out: Path) -> Path:
         "--keep-edges.by-vclass", "passenger", "--remove-edges.isolated", "true", *TLS_ARGS,
     ])
     return net
+
+
+def add_left_pockets(net_file: Path, tls_id: str, out: Path) -> tuple[Path, list[str]]:
+    """Give each approach whose left turn shares a through lane its own left lane.
+
+    Only the last edge before the stop line is widened. SUMO then adds protected left phases.
+    Returns the network to use and the ids of the widened edges.
+    """
+    prefix = out / "plain"
+    _netconvert(["-s", str(net_file), "--plain-output-prefix", str(prefix)])
+    con_file, edge_file = Path(f"{prefix}.con.xml"), Path(f"{prefix}.edg.xml")
+    cons, edges = ET.parse(con_file), ET.parse(edge_file)
+    net = sumolib.net.readNet(str(net_file))
+    widened = {}
+    tls_edges = {}
+    for lane_in, lane_out, _ in net.getTLS(tls_id).getConnections():
+        src, dst = lane_in.getEdge(), lane_out.getEdge()
+        move = turn_type(_heading(src, True), _heading(dst, False))
+        tls_edges.setdefault(src, {}).setdefault(move, set()).add((lane_in.getIndex(), dst.getID()))
+    nodes = {e.getToNode().getID() for e in tls_edges}
+    for src, moves in tls_edges.items():
+        left = moves.get("left", set())
+        if src.getFromNode().getID() in nodes or not left or "through" not in moves:
+            continue
+        if {i for i, _ in left} & {i for i, _ in moves["through"]}:
+            widened[src.getID()] = (src.getLaneNumber(), {d for _, d in left},
+                                    {d for _, d in moves.get(None, set())})
+    if not widened:
+        return net_file, []
+    for edge in edges.getroot().findall("edge"):
+        if edge.get("id") not in widened:
+            continue
+        lanes = widened[edge.get("id")][0]
+        edge.set("numLanes", str(lanes + 1))
+        for lane in edge.findall("lane"):
+            if lane.get("index") == str(lanes - 1):
+                ET.SubElement(edge, "lane", {**lane.attrib, "index": str(lanes)})
+    root = cons.getroot()
+    for con in list(root):
+        src = con.get("from")
+        if con.tag == "connection" and src in widened and (con.get("to") in widened[src][1] | widened[src][2]):
+            root.remove(con)
+    for src, (lanes, targets, _) in widened.items():
+        for dst in sorted(targets):
+            ET.SubElement(root, "connection", {
+                "from": src, "to": dst, "fromLane": str(lanes),
+                "toLane": str(net.getEdge(dst).getLaneNumber() - 1)})
+    cons.write(con_file, encoding="utf-8", xml_declaration=True)
+    edges.write(edge_file, encoding="utf-8", xml_declaration=True)
+    result = out / "pockets.net.xml"
+    _netconvert(["-n", f"{prefix}.nod.xml", "-e", str(edge_file), "-x", str(con_file),
+                 "-o", str(result), "--output.street-names", "true", *TLS_ARGS])
+    return result, sorted(widened)
 
 
 def _heading(edge, at_end: bool) -> float:

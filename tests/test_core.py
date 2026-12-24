@@ -154,3 +154,31 @@ def test_cli_demo_writes_report(tmp_path):
     html = (tmp_path / "report.html").read_text(encoding="utf-8")
     assert "учебный" in html and "data:image/png" in html
     assert (tmp_path / "results.csv").read_text().count("\n") == 1 + 2 * 3
+
+
+def test_lane_overrides(tmp_path):
+    _osm(tmp_path / "x.osm")
+    changed = network.apply_lanes(tmp_path / "x.osm", tmp_path / "y.osm", {"Туран": 5}, {"Тест": 4})
+    assert changed == ["улица Тест"]  # assumed values never replace existing tags
+    ix = network.describe(network.build_osm(tmp_path / "y.osm", tmp_path), (("Туран",), ("Тест",)))
+    assert {a.street: a.lanes for a in ix.approaches} == {"проспект Туран": 3, "улица Тест": 4}
+
+
+def test_roads_only_drops_editor_names():
+    raw = (b'<osm><node id="1" lat="1" lon="1" user="someone" uid="5"/><node id="2" lat="1" lon="2"/>'
+           b'<way id="3" user="someone"><nd ref="1"/><tag k="highway" v="primary_link"/></way>'
+           b'<way id="4"><nd ref="2"/><tag k="building" v="yes"/></way></osm>')
+    out = cli.roads_only(raw)
+    assert b"someone" not in out and b'id="3"' in out and b'id="2"' not in out and b'id="4"' not in out
+
+
+def test_left_pockets_add_protected_left(tmp_path):
+    _osm(tmp_path / "x.osm")
+    streets = (("Туран",), ("Тест",))
+    net = network.build_osm(tmp_path / "x.osm", tmp_path)
+    before = network.describe(net, streets)
+    net, widened = network.add_left_pockets(net, before.tls_id, tmp_path)
+    after = network.describe(net, streets, before.tls_id)
+    assert len(widened) == 4
+    assert len(signals.stages(after)) == 4
+    assert [a.routes for a in after.approaches] == [a.routes for a in before.approaches]

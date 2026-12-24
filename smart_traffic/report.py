@@ -74,6 +74,12 @@ def takeaways(result: dict) -> list[str]:
                  if v["significant"] and (v["delta"] > 0) == METRICS[k][2]]
         if worse:
             out.append(f"{name}, стало хуже: {', '.join(worse)}.")
+        fair = result.get("vs_fixed", {}).get(mode)
+        if fair:
+            d = fair["wait_mean_s"]
+            verdict = "разница не доказана" if not d["significant"] else (
+                f"ожидание {'меньше' if d['delta'] < 0 else 'больше'} на {num(abs(d['delta_pct']))}%")
+            out.append(f"{name} против подобранного плана: {verdict}.")
     return out
 
 
