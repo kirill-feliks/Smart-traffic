@@ -153,7 +153,7 @@ def cmd_run(args: argparse.Namespace) -> None:
         print("\n".join("  " + t for t in report.takeaways(r)), flush=True)
     version = subprocess.run([sumolib.checkBinary("sumo"), "--version"], capture_output=True, text=True)
     report.write_all({
-        "title": title, "tls_id": ix.tls_id, "warnings": warnings, "results": results,
+        "title": title, "real_plan": bool(greens), "tls_id": ix.tls_id, "warnings": warnings, "results": results,
         "sumo_version": version.stdout.split("\n")[0].split()[-1],
         "command": "python -m smart_traffic " + shlex.join(args.raw),
     }, Path(args.out))

@@ -134,7 +134,11 @@ def write_all(summary: dict, out: Path) -> None:
         img = base64.b64encode(png.read_bytes()).decode()
         others = [m for m in r["comparison"] if m != "baseline"]
         cards = ""
-        if others:
+        if others and not summary["real_plan"]:
+            cards = ("<p><b>Главную цифру экономии назвать нельзя:</b> действующий план светофора не задан. "
+                     "Проценты ниже сравнивают режимы с условным планом SUMO. "
+                     "Полезнее смотреть на строки «против подобранного плана».</p>")
+        elif others:
             best = min(others, key=lambda m: r["comparison"][m]["wait_mean_s"]["value"])
             cards = "".join(
                 f'<div class="card"><span>{METRICS[k][0]}, {METRICS[k][1]}</span>'

@@ -152,7 +152,7 @@ def test_osm_dual_carriageway(tmp_path):
 def test_cli_demo_writes_report(tmp_path):
     assert cli.main(["run", "--demo", "--peak", "morning", "--mode", "adaptive_traci", "--out", str(tmp_path)]) == 0
     html = (tmp_path / "report.html").read_text(encoding="utf-8")
-    assert "учебный" in html and "data:image/png" in html
+    assert "назвать нельзя" in html and "учебный" in html and "data:image/png" in html
     assert (tmp_path / "results.csv").read_text().count("\n") == 1 + 2 * 3
 
 
