@@ -81,7 +81,7 @@ def run_fixed_quick(ix: Intersection, plan: list[Phase], rates: list[Rate], seed
 
 
 class AdaptiveController:
-    """Queue-aware stage selection from 80 m detectors, inside fixed safety bounds."""
+    """Adjusts a fixed plan from 80 m detectors, inside fixed safety bounds."""
 
     def __init__(self, ix: Intersection, stage_list: list[Stage], params: AdaptiveParams,
                  bus_priority: bool, conn) -> None:
@@ -92,7 +92,6 @@ class AdaptiveController:
                        or {ix.links[i][0] for i, s in enumerate(st.state) if s == "g"}) & entry
                       for st in stage_list]
         self.cur, self.green, self.held = 0, 0, 0
-        self.red = [0] * len(stage_list)
         self.pending: list[str] = []
         conn.trafficlight.setRedYellowGreenState(ix.tls_id, stage_list[0].state)
 
@@ -103,8 +102,6 @@ class AdaptiveController:
         return max(1, self.stages[self.cur].min_green - self.green)
 
     def step(self, dt: int) -> None:
-        for i in range(len(self.red)):
-            self.red[i] = 0 if i == self.cur and not self.pending else self.red[i] + dt
         if self.pending:
             self.conn.trafficlight.setRedYellowGreenState(self.ix.tls_id, self.pending.pop(0))
             return
@@ -113,11 +110,11 @@ class AdaptiveController:
             return
         det = self.conn.lanearea
         mine = self.lanes[self.cur]
-        halted = {x: det.getLastStepHaltingNumber(f"det|{x}") for ls in self.lanes for x in ls - mine}
+        present = {x: det.getLastStepVehicleNumber(f"det|{x}") for x in set().union(*self.lanes)}
         # The busiest lane decides, so a full left pocket can compete with several through lanes.
-        queued = [max((halted[x] for x in ls - mine), default=0) for ls in self.lanes]
-        in_zone = max(det.getLastStepVehicleNumber(f"det|{x}") for x in mine)
-        args = (self.cur, self.green, queued, in_zone, self.red, self.stages, self.p)
+        waiting = [max((present[x] for x in ls - mine), default=0) for ls in self.lanes]
+        in_zone = max(present[x] for x in mine)
+        args = (self.cur, self.green, waiting, in_zone, self.stages, self.p)
         nxt = choose_stage(*args)
         if nxt != self.cur and self.bus and self.held < self.p.bus_extension and any(
                 v.startswith("bus") for x in mine for v in det.getLastStepVehicleIDs(f"det|{x}")):

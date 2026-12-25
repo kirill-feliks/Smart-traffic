@@ -4,7 +4,7 @@ import pytest
 
 from smart_traffic import cli, demand, metrics, network, signals, simulate
 
-P = signals.AdaptiveParams(margin=2, max_green=60, max_red=120)
+P = signals.AdaptiveParams(targets=(30, 12), gap=0, stretch=1.5)
 ST = [signals.Stage("Gr", 20), signals.Stage("rG", 7)]
 
 
@@ -38,22 +38,35 @@ def test_no_movement_loses_green_without_yellow(ix):
         assert not any(x in "Gg" and y == "r" for x, y in zip(a, b))
 
 
-@pytest.mark.parametrize("green,queued,zone,red,expected", [
-    (19, [0, 50], 0, [0, 500], 0),   # minimum green always holds
-    (30, [0, 0], 0, [0, 500], 0),    # nobody else waits
-    (30, [0, 3], 5, [0, 30], 0),     # current flow is larger
-    (30, [0, 8], 5, [0, 30], 1),     # rival queue is larger
-    (30, [0, 1], 0, [0, 30], 1),     # current green is empty
-    (60, [0, 1], 9, [0, 70], 1),     # maximum green
-    (30, [0, 1], 9, [0, 120], 1),    # maximum red
+@pytest.mark.parametrize("green,waiting,zone,expected", [
+    (19, [0, 9], 0, 0),   # minimum green always holds
+    (25, [0, 9], 0, 1),   # served early
+    (25, [0, 9], 3, 0),   # plan still running
+    (30, [0, 9], 3, 1),   # plan finished, flow has thinned out
+    (30, [0, 9], 5, 0),   # plan finished, dense flow: extend
+    (45, [0, 9], 5, 1),   # extension used up
+    (90, [0, 0], 0, 0),   # nobody waits elsewhere: rest in green
 ])
-def test_choose_stage(green, queued, zone, red, expected):
-    assert signals.choose_stage(0, green, queued, zone, red, ST, P) == expected
+def test_choose_stage(green, waiting, zone, expected):
+    assert signals.choose_stage(0, green, waiting, zone, ST, P) == expected
 
 
-def test_bus_hold_never_overrides_max_red():
-    assert signals.choose_stage(0, 30, [0, 8], 5, [0, 30], ST, P, hold=True) == 0
-    assert signals.choose_stage(0, 30, [0, 1], 5, [0, 120], ST, P, hold=True) == 1
+def test_stage_order_is_kept_and_empty_stages_are_skipped():
+    st = [signals.Stage(s, 7) for s in ("Grr", "rGr", "rrG")]
+    p = signals.AdaptiveParams((10, 10, 10))
+    assert signals.choose_stage(0, 10, [0, 1, 50], 0, st, p) == 1
+    assert signals.choose_stage(0, 10, [0, 0, 50], 0, st, p) == 2
+
+
+def test_neutral_settings_repeat_the_fixed_plan(ix):
+    window = simulate.Window(100, 400)
+    rates = demand.synthetic_rates(ix, "morning", window.end)
+    st, greens = signals.stages(ix), [29, 8, 29, 8]
+    plan = signals.build_plan(st, greens)
+    neutral = signals.AdaptiveParams(tuple(greens), gap=-1, stretch=1.0, skip=False)
+    fixed = simulate.run_full(ix, plan, rates, 7, window)
+    assert simulate.run_full(ix, plan, rates, 7, window, (st, neutral, False)).wait_mean_s == pytest.approx(
+        fixed.wait_mean_s, rel=0.05)
 
 
 def test_search_is_reproducible_and_not_worse_than_start():
@@ -106,7 +119,7 @@ def test_runs_repeat_exactly_and_adaptive_works(ix):
     a, b = (simulate.run_full(ix, plan, rates, 5, window) for _ in range(2))
     quick = simulate.run_fixed_quick(ix, plan, rates, 5, window)
     assert a == b and quick.wait_mean_s == a.wait_mean_s
-    adaptive = [simulate.run_full(ix, plan, rates, 5, window, (st, P, True)) for _ in range(2)]
+    adaptive = [simulate.run_full(ix, plan, rates, 5, window, (st, signals.AdaptiveParams((29, 8, 29, 8)), True)) for _ in range(2)]
     assert adaptive[0] == adaptive[1] and adaptive[0] != a
     assert adaptive[0].unserved_veh == 0
 
@@ -153,7 +166,7 @@ def test_cli_demo_writes_report(tmp_path):
     assert cli.main(["run", "--demo", "--peak", "morning", "--mode", "adaptive_traci", "--out", str(tmp_path)]) == 0
     html = (tmp_path / "report.html").read_text(encoding="utf-8")
     assert "назвать нельзя" in html and "учебный" in html and "data:image/png" in html
-    assert (tmp_path / "results.csv").read_text().count("\n") == 1 + 2 * 3
+    assert (tmp_path / "results.csv").read_text().count("\n") == 1 + 3 * 3
 
 
 def test_lane_overrides(tmp_path):

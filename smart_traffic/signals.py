@@ -21,10 +21,16 @@ class Stage:
 
 @dataclass(frozen=True)
 class AdaptiveParams:
-    margin: int = 2  # extra queued vehicles a rival stage needs to take over
-    max_green: int = 60
-    max_red: int = 120
+    """Limits for adjusting a fixed plan. gap=-1, stretch=1.0, skip=False repeats the plan exactly."""
+
+    targets: tuple[int, ...]  # green seconds of the plan being adjusted
+    gap: int = 0  # end green early once the busiest served lane has this many vehicles or fewer
+    stretch: float = 1.25  # longest green as a multiple of the target
+    skip: bool = True  # pass over stages where nobody waits
     bus_extension: int = 10
+
+
+FLOWING_VEH = 4  # vehicles in 80 m of one lane that still justify running past the target
 
 
 def green_indices(phases: list[Phase]) -> list[int]:
@@ -110,23 +116,19 @@ def search_fixed(stage_list: list[Stage], start: list[int],
     return list(best), tried[best]
 
 
-def choose_stage(cur: int, green_s: int, queued: list[int], in_zone: int, red_s: list[int],
+def choose_stage(cur: int, green_s: int, waiting: list[int], in_zone: int,
                  stage_list: list[Stage], p: AdaptiveParams, hold: bool = False) -> int:
     """Return the stage to run next; equal to `cur` means keep the green.
 
-    queued: vehicles stopped in the busiest lane of each stage, skipping lanes `cur` serves.
+    waiting: vehicles in the busiest lane of each stage, skipping lanes `cur` serves.
     in_zone: vehicles in the busiest lane of the current green within detector range.
     hold: a bus is approaching on green and its extension is not used up.
+    Stages keep their order, so no demand waits longer than one full cycle for its green.
     """
-    if green_s < stage_list[cur].min_green:
+    if hold or green_s < stage_list[cur].min_green:
         return cur
-    rivals = [i for i, q in enumerate(queued) if i != cur and q > 0]
-    if not rivals:
-        return cur
-    overdue = [i for i in rivals if red_s[i] >= p.max_red]
-    if overdue:  # fairness beats everything except minimum green
-        return max(overdue, key=lambda i: (red_s[i], -i))
-    best = max(rivals, key=lambda i: (queued[i], red_s[i], -i))
-    if green_s >= p.max_green or in_zone == 0 or queued[best] > in_zone + p.margin:
-        return cur if hold else best
-    return cur
+    order = [(cur + k) % len(stage_list) for k in range(1, len(stage_list))]
+    nxt = next((i for i in order if waiting[i] > 0 or not p.skip), cur)
+    target = p.targets[cur]
+    over = green_s >= target and (in_zone < FLOWING_VEH or green_s >= target * p.stretch)
+    return nxt if over or in_zone <= p.gap else cur
