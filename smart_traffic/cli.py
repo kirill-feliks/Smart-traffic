@@ -1,4 +1,4 @@
-"""Command line: `inspect` shows a signal, `run` compares strategies, `fetch` downloads a map."""
+"""Command line: `panel` opens the web panel, `inspect` shows a signal, `run` compares strategies, `fetch` downloads a map."""
 from __future__ import annotations
 
 import argparse
@@ -177,6 +177,18 @@ def cmd_run(args: argparse.Namespace) -> None:
     print(f"report: {Path(args.out) / 'report.html'}")
 
 
+def cmd_panel(args: argparse.Namespace) -> None:
+    from .panel import Panel, serve
+
+    def load_form(preset: str, out: Path) -> tuple[Intersection, list[str]]:
+        ix, _, notes = load(argparse.Namespace(preset=preset, osm=None, out=str(out), streets=None, tls=None,
+                                               lanes=None, no_left_pockets=False))
+        return ix, notes
+    ready = {k: p.title for k, p in PRESETS.items() if p.bbox is None or Path(f"maps/{k}.osm").exists()}
+    order = sorted(ready, key=lambda k: k == "demo")  # real junctions first
+    serve(Panel({k: ready[k] for k in order}, load_form, Path(args.out)), args.port, not args.no_browser)
+
+
 def main(argv: list[str] | None = None) -> int:
     raw = list(sys.argv[1:] if argv is None else argv)
     parser = argparse.ArgumentParser(prog="smart_traffic", description=__doc__)
@@ -207,6 +219,11 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--counts", help="CSV with measured turning counts")
         p.add_argument("--signal-plan", help='JSON with the real plan: greens, yellow, all_red, min_green')
         p.add_argument("--demo", action="store_true", help="fast check with few short runs")
+    p = sub.add_parser("panel", help="open the panel in a browser")
+    p.set_defaults(func=cmd_panel)
+    p.add_argument("--port", type=int, default=8080)
+    p.add_argument("--out", default="out/panel")
+    p.add_argument("--no-browser", action="store_true")
     args = parser.parse_args(raw)
     args.raw = raw
     try:
