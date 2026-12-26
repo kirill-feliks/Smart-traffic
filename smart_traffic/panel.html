@@ -58,6 +58,10 @@ async function load(){
     cell(tr,String(n+1));cell(tr,who);cell(tr,num('green'+n,'Зелёный, фаза '+(n+1),1));cell(tr,m);return tr}));
   $('counts').replaceChildren(...data.movements.map((m,n)=>{const tr=document.createElement('tr');cell(tr,m.label);
     for(const [k,t] of [['cars','легковые'],['buses','автобусы'],['trucks','грузовые']])cell(tr,num(k+n,m.label+', '+t,0));return tr}));
+  const pub=data.published,put=(id,v)=>{if(v!==undefined)$(id).value=v};
+  $('yellow').value=pub.plan?.yellow??3;$('all_red').value=pub.plan?.all_red??2;$('minutes').value=pub.minutes??15;
+  pub.plan?.greens.forEach((g,n)=>put('green'+n,g));pub.plan?.min_green?.forEach((g,n)=>put('min'+n,g));
+  pub.counts?.forEach((r,n)=>['cars','buses','trucks'].forEach((k,c)=>put(k+n,r[c])));
   say('');$('form').hidden=false;
 }
 const val=id=>$(id).value===''?null:Number($(id).value);

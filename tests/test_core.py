@@ -1,4 +1,7 @@
+import argparse
+import json
 import xml.etree.ElementTree as ET
+from pathlib import Path
 
 import pytest
 
@@ -252,3 +255,19 @@ def test_recommendation_lists_seconds_per_stage(ix):
     assert "не совет для дороги" in report.recommendation(result, False)
     result["comparison"]["optimized_fixed"] = metrics.compare(slow, slow)
     assert "Рекомендации нет" in report.recommendation(result, True)
+
+
+def test_published_kabanbay_plan_is_reproduced(tmp_path):
+    from smart_traffic import panel
+    args = argparse.Namespace(preset="kabanbay", osm=None, out=str(tmp_path), streets=None, tls=None, lanes=None,
+                              no_left_pockets=False)
+    ix, _, notes = cli.load(args)
+    plan = json.loads(Path("data/kabanbay/plan.json").read_text())
+    stage_list = signals.SignalPlan(**plan).apply(signals.stages(ix))
+    phases = signals.build_plan(stage_list, plan["greens"])
+    assert sum(d for d, _ in phases) == 103  # cycle printed in the article
+    assert [len(signals.stage_movements(ix, s)) for s in stage_list] == [3, 3, 5, 3]
+    for name, total in (("morning", 5262), ("evening", 5600)):
+        rates, end = demand.measured_rates(ix, Path(f"data/kabanbay/{name}.csv"), 0)
+        assert end == 3600 and round(sum(r.veh_h for r in rates)) == total
+    assert len(panel.describe_form(ix, notes, Path("data/kabanbay"))["published"]["counts"]) == 10

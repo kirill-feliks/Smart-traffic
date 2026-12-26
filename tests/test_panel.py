@@ -12,7 +12,7 @@ from smart_traffic import network, panel
 @pytest.fixture()
 def site(tmp_path):
     def load(preset, out):
-        return network.describe(network.build_demo(out)), ["note"]
+        return network.describe(network.build_demo(out)), ["note"], tmp_path / "none"
     p = panel.Panel({"demo": "Учебный"}, load, tmp_path / "панель out")
     server = panel.make_server(p, 0)
     threading.Thread(target=server.serve_forever, daemon=True).start()

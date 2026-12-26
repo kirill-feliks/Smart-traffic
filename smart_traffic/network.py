@@ -14,6 +14,8 @@ ALL_RED_S = 2
 DEFAULT_SPEED_KMH = 60  # assumed where OSM has no limit
 UPSTREAM_M = 400.0
 DOWNSTREAM_M = 100.0
+POCKET_M = 40.0  # an added left lane is continued upstream until it is this long
+POCKET_EDGE_MAX_M = 250.0  # longer map segments are not widened just to lengthen a pocket
 MOVEMENTS = ("through", "left", "right")
 
 
@@ -25,6 +27,10 @@ class Preset:
     bbox: tuple[float, float, float, float] | None = None  # west, south, east, north
     streets: tuple[tuple[str, ...], ...] = ()
     lanes: tuple[tuple[str, int], ...] = ()  # assumed lanes per direction where OSM has none
+    # Real signal stages, if known: heading + first letter of the movement, "*" if it gives way.
+    stages: tuple[str, ...] = ()
+    note: str = ""
+    forced_lanes: tuple[tuple[str, int], ...] = ()  # replaces OSM where counts prove it wrong
 
 
 @dataclass
@@ -131,7 +137,7 @@ def build_osm(osm: Path, out: Path) -> Path:
 def add_left_pockets(net_file: Path, tls_id: str, out: Path) -> tuple[Path, list[str]]:
     """Give each approach whose left turn shares a through lane its own left lane.
 
-    Only the last edge before the stop line is widened. SUMO then adds protected left phases.
+    The map often cuts the last metres into tiny edges, so the lane is continued upstream. SUMO then adds protected left phases.
     Returns the network to use and the ids of the widened edges.
     """
     prefix = out / "plain"
@@ -155,10 +161,22 @@ def add_left_pockets(net_file: Path, tls_id: str, out: Path) -> tuple[Path, list
                                     {d for _, d in moves.get(None, set())})
     if not widened:
         return net_file, []
+    grown = {src: lanes for src, (lanes, _, _) in widened.items()}
+    entering = []
+    for src in widened:
+        chain, length = [net.getEdge(src)], net.getEdge(src).getLength()
+        for up_id in _extend(chain[0], UPSTREAM_M, True, nodes)[-2::-1]:
+            up = net.getEdge(up_id)
+            entering.append((up, chain[-1]))
+            if length >= POCKET_M or up.getLength() > POCKET_EDGE_MAX_M or up_id in grown:
+                break
+            grown[up_id] = up.getLaneNumber()
+            chain.append(up)
+            length += up.getLength()
     for edge in edges.getroot().findall("edge"):
-        if edge.get("id") not in widened:
+        if edge.get("id") not in grown:
             continue
-        lanes = widened[edge.get("id")][0]
+        lanes = grown[edge.get("id")]
         edge.set("numLanes", str(lanes + 1))
         for lane in edge.findall("lane"):
             if lane.get("index") == str(lanes - 1):
@@ -173,6 +191,10 @@ def add_left_pockets(net_file: Path, tls_id: str, out: Path) -> tuple[Path, list
             ET.SubElement(root, "connection", {
                 "from": src, "to": dst, "fromLane": str(lanes),
                 "toLane": str(net.getEdge(dst).getLaneNumber() - 1)})
+    for up, down in entering:  # let vehicles reach the new lane from the one before it
+        ET.SubElement(root, "connection", {
+            "from": up.getID(), "to": down.getID(), "toLane": str(down.getLaneNumber()),
+            "fromLane": str(up.getLaneNumber() - (up.getID() not in grown))})
     cons.write(con_file, encoding="utf-8", xml_declaration=True)
     edges.write(edge_file, encoding="utf-8", xml_declaration=True)
     result = out / "pockets.net.xml"
@@ -241,8 +263,22 @@ def find_tls(net, streets: tuple[tuple[str, ...], ...] = (), tls_id: str | None 
     return max(found, key=lambda t: (len(t.getConnections()), t.getID())).getID()
 
 
+def stage_states(approaches: list[Approach], links: list[tuple[str, str]], spec: tuple[str, ...]) -> list[str]:
+    """Signal states for stages written like "Nt Nr St", instead of the ones netconvert guesses."""
+    code = {(a.id, r[r.index(a.id) + 1]): a.heading + m[0] for a in approaches for m, r in a.routes.items()}
+    names = [code.get((a.rsplit("_", 1)[0], b.rsplit("_", 1)[0])) for a, b in links]
+    known = set(names)
+    states = []
+    for stage in spec:
+        green = {item.rstrip("*"): "g" if item.endswith("*") else "G" for item in stage.split()}
+        if set(green) - known:
+            raise ValueError(f"stage {stage!r}: no such movements: {sorted(set(green) - known)}")
+        states.append("".join(green.get(n, "r") for n in names))
+    return states
+
+
 def describe(net_file: Path, streets: tuple[tuple[str, ...], ...] = (),
-             tls_id: str | None = None) -> Intersection:
+             tls_id: str | None = None, spec: tuple[str, ...] = ()) -> Intersection:
     net = sumolib.net.readNet(str(net_file), withPrograms=True)
     tls = net.getTLS(find_tls(net, streets, tls_id))
     conns = tls.getConnections()
@@ -286,4 +322,6 @@ def describe(net_file: Path, streets: tuple[tuple[str, ...], ...] = (),
         ap.routes = {m: best[m][1] for m in MOVEMENTS if m in best}
         if ap.routes:
             approaches.append(ap)
+    if spec:
+        phases = [(30, s) for s in stage_states(approaches, links, spec)]
     return Intersection(Path(net_file), tls.getID(), approaches, links, phases)

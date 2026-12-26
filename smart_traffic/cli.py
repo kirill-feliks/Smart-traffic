@@ -28,6 +28,19 @@ PRESETS = {
     "mangilik-el": Preset("Мангилик Ел / Улы Дала", (71.4190, 51.0903, 71.4350, 51.1007),
                           (("Мәңгілік Ел", "Мангилик Ел"), ("Ұлы Дала", "Улы Дала")),
                           (("Мәңгілік Ел", 3), ("Ұлы Дала", 2))),
+    "kabanbay": Preset("Кабанбай батыра / Улы Дала", (71.3980, 51.0930, 71.4140, 51.1040),
+                       (("Қабанбай", "Кабанбай"), ("Ұлы Дала", "Улы Дала")),
+                       (),
+                       ("Nt Nr St", "Nt Nr Nl", "Et El* Wt Wl* Wr", "St Sl Wr"),
+                       "Фазы, план светофора от 16.08.2022 и подсчёт машин взяты из статьи: Жандарбекова, Арпабеков, "
+                       "Мурзабекова, Вестник ЕНУ, 2023, doi.org/10.32523/2616-7263-2023-143-2-156-166. "
+                       "С тех пор план и поток могли измениться. В статье нет доли автобусов и грузовых, "
+                       "все машины посчитаны как легковые. "
+                       "Принято по 3 полосы в каждую сторону: с 2 полосами, как местами в карте, "
+                       "подсчитанный поток не проходит. Полосы нужно сверить с местностью. "
+                       "Левые повороты с Улы Дала модель занижает: в пробном расчёте за 40 минут "
+                       "проехала примерно половина подсчитанных машин.",
+                       (("Қабанбай", 3), ("Ұлы Дала", 3))),
     "turan-orynbor": Preset("Туран / Орынбор", (71.3920, 51.1080, 71.4075, 51.1184),
                             (("Тұран", "Туран"), ("Орынбор",)), (("Тұран", 3), ("Орынбор", 2))),
     "turan-syganak": Preset("Туран / Сыганак", (71.3967, 51.1219, 71.4125, 51.1321),
@@ -44,6 +57,7 @@ def load(args: argparse.Namespace) -> tuple[Intersection, str, list[str]]:
     if not osm.exists():
         raise ValueError(f"no map file {osm}; run: python -m smart_traffic fetch --preset {args.preset}")
     streets = tuple((s,) for s in args.streets) if args.streets else preset.streets
+    spec = () if args.streets or args.osm or args.tls else preset.stages
     forced = {}
     for item in args.lanes or []:
         name, _, count = item.rpartition("=")
@@ -52,20 +66,22 @@ def load(args: argparse.Namespace) -> tuple[Intersection, str, list[str]]:
         forced[name] = int(count)
     work.mkdir(parents=True, exist_ok=True)
     assumed = dict(preset.lanes)
-    changed = apply_lanes(osm, work / "map.osm", assumed, forced)
+    changed = apply_lanes(osm, work / "map.osm", assumed, {**(dict(preset.forced_lanes) if spec else {}), **forced})
     net = build_osm(work / "map.osm", work)
     ix = describe(net, streets, args.tls)
     pockets: list[str] = []
     if not args.no_left_pockets:
         net, pockets = add_left_pockets(net, ix.tls_id, work)
-        ix = describe(net, streets, ix.tls_id)
+    ix = describe(net, streets, ix.tls_id, spec)
     notes = [f"Число полос в одну сторону задано флагом --lanes: {n}, {v}." for n, v in forced.items()]
     notes += [f"Для части улицы {n} в OpenStreetMap нет числа полос. Принято {v} в одну сторону, "
               "нужно сверить с местностью." for n, v in assumed.items()
               if any(n in c for c in changed) and not any(f.lower() in n.lower() for f in forced)]
     if pockets:
         notes.append(f"В карте нет отдельных полос для левого поворота. Они добавлены как допущение на подходах: "
-                     f"{len(pockets)}. Вместе с ними появились отдельные фазы левого поворота.")
+                     f"{len(pockets)}." + ("" if spec else " Вместе с ними появились отдельные фазы левого поворота."))
+    if spec:
+        notes.append(preset.note)
     notes.append(f"Где скорость не отмечена, принято {DEFAULT_SPEED_KMH} км/ч. "
                  "Карта: участники OpenStreetMap, лицензия ODbL.")
     names = " / ".join(sorted({a.street for a in ix.approaches}))
@@ -180,12 +196,12 @@ def cmd_run(args: argparse.Namespace) -> None:
 def cmd_panel(args: argparse.Namespace) -> None:
     from .panel import Panel, serve
 
-    def load_form(preset: str, out: Path) -> tuple[Intersection, list[str]]:
+    def load_form(preset: str, out: Path) -> tuple[Intersection, list[str], Path]:
         ix, _, notes = load(argparse.Namespace(preset=preset, osm=None, out=str(out), streets=None, tls=None,
                                                lanes=None, no_left_pockets=False))
-        return ix, notes
+        return ix, notes, Path("data") / preset
     ready = {k: p.title for k, p in PRESETS.items() if p.bbox is None or Path(f"maps/{k}.osm").exists()}
-    order = sorted(ready, key=lambda k: k == "demo")  # real junctions first
+    order = sorted(ready, key=lambda k: (k == "demo", not Path(f"data/{k}").exists()))  # real data first
     serve(Panel({k: ready[k] for k in order}, load_form, Path(args.out)), args.port, not args.no_browser)
 
 

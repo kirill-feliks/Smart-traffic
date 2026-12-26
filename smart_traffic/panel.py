@@ -21,7 +21,21 @@ PAGE = Path(__file__).with_name("panel.html")
 MAX_BODY = 100_000
 
 
-def describe_form(ix: Intersection, notes: list[str]) -> dict:
+def published(ix: Intersection, folder: Path) -> dict:
+    """Plan and counts kept in the repository for this junction, to fill the form in advance."""
+    result: dict = {}
+    if (folder / "plan.json").exists():
+        result["plan"] = json.loads((folder / "plan.json").read_text(encoding="utf-8"))
+    if (folder / "morning.csv").exists():
+        with open(folder / "morning.csv", newline="", encoding="utf-8") as fh:
+            rows = {(r["approach"], r["movement"]): r for r in csv.DictReader(fh)}
+        order = [rows[a.id, m] for a in ix.approaches for m in a.routes]
+        result["minutes"] = int(order[0]["interval_min"])
+        result["counts"] = [[int(r[c]) for c in ("cars", "buses", "trucks")] for r in order]
+    return result
+
+
+def describe_form(ix: Intersection, notes: list[str], data: Path) -> dict:
     who = []
     for st in stages(ix):
         groups: dict[tuple[str, str], list[str]] = {}
@@ -30,6 +44,7 @@ def describe_form(ix: Intersection, notes: list[str]) -> dict:
         who.append([f"{s}, на {HEADING_RU[h]}: {', '.join(m)}" for (s, h), m in groups.items()])
     return {
         "notes": notes,
+        "published": published(ix, data),
         "stages": [{"who": w, "min_green": st.min_green} for w, st in zip(who, stages(ix))],
         "movements": [{"approach": a.id, "movement": m,
                        "label": f"{a.street}, на {HEADING_RU[a.heading]}: {MOVE_RU[m]}"}
