@@ -238,3 +238,17 @@ def test_jammed_modes_are_not_compared():
     text = " ".join(report.takeaways(result))
     assert "Подобранный план: снижает" in text
     assert "Адаптивный: в модели затор" in text and "Адаптивный: снижает" not in text
+
+
+def test_recommendation_lists_seconds_per_stage(ix):
+    moves = signals.stage_movements(ix, signals.stages(ix)[1])
+    assert {(h, m) for _, h, m in moves} == {("N", "left"), ("S", "left")}
+    values = dict.fromkeys(metrics.METRICS, 1.0) | {"unserved_veh": 0}
+    slow, fast = ([metrics.RunMetrics(**(values | {"wait_mean_s": w}))] * 2 for w in (60.0, 30.0))
+    result = {"vehicles_per_hour": 1000, "parameters": {"baseline_greens": [8], "optimized_greens": [20]},
+              "stages": [{"movements": moves, "yellow": 3, "all_red": 2}],
+              "comparison": {"baseline": metrics.compare(slow, slow), "optimized_fixed": metrics.compare(slow, fast)}}
+    assert "+12 с" in report.recommendation(result, True)
+    assert "не совет для дороги" in report.recommendation(result, False)
+    result["comparison"]["optimized_fixed"] = metrics.compare(slow, slow)
+    assert "Рекомендации нет" in report.recommendation(result, True)

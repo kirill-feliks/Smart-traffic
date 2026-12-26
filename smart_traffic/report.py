@@ -94,6 +94,38 @@ def takeaways(result: dict) -> list[str]:
     return out
 
 
+HEADING_RU = {"N": "север", "E": "восток", "S": "юг", "W": "запад"}
+MOVE_RU = {"through": "прямо", "left": "налево", "right": "направо"}
+
+
+def recommendation(result: dict, real_plan: bool) -> str:
+    """What to change, stage by stage, or a plain statement that nothing can be recommended."""
+    new = result["parameters"].get("optimized_greens")
+    if not new:
+        return ""
+    if jammed(result, "optimized_fixed"):
+        return "<h3>Что изменить</h3><p>Рекомендации нет: в модели затор даже с подобранным планом.</p>"
+    wait = result["comparison"]["optimized_fixed"]["wait_mean_s"]
+    if not (wait["significant"] and wait["delta"] < 0):
+        return "<h3>Что изменить</h3><p>Рекомендации нет: подобранный план не дал доказанного улучшения.</p>"
+    old = result["parameters"]["baseline_greens"]
+    rows = []
+    for n, (st, a, b) in enumerate(zip(result["stages"], old, new), 1):
+        groups: dict[tuple[str, str], list[str]] = {}
+        for street, heading, move in st["movements"]:
+            groups.setdefault((street, heading), []).append(MOVE_RU[move])
+        who = "<br>".join(f"{escape(s)}, на {HEADING_RU[h]}: {', '.join(m)}" for (s, h), m in groups.items())
+        change = "без изменений" if a == b else f"{b - a:+d} с".replace("-", "\u2212")
+        rows.append(f"<tr><td>{n}</td><td>{who}</td><td>{a} с</td><td>{b} с</td><td><b>{change}</b></td></tr>")
+    pause = sum(s["yellow"] + s["all_red"] for s in result["stages"])
+    rows.append(f"<tr><td></td><td>Весь цикл</td><td>{sum(old) + pause} с</td><td>{sum(new) + pause} с</td><td></td></tr>")
+    status = ("Перед включением план должны проверить службы, отвечающие за светофор." if real_plan else
+              "<b>Это пример, а не совет для дороги:</b> столбец «Сейчас» условный, действующий план не задан.")
+    return (f'<h3>Что изменить: длительность зелёного</h3><p>{status}</p><div class="scroll"><table>'
+            f"<tr><th>Фаза</th><th>Кому зелёный</th><th>Сейчас{'' if real_plan else ' (условно)'}</th>"
+            f"<th>Поставить</th><th>Изменение</th></tr>{''.join(rows)}</table></div>")
+
+
 def _table(result: dict) -> str:
     modes = list(result["comparison"])
     head = "".join(f"<th>{MODE_RU[m]}</th>" for m in modes)
@@ -162,6 +194,7 @@ def write_all(summary: dict, out: Path) -> None:
             cards = f"<p>Изменение в режиме «{MODE_RU[best]}»:</p><div class='cards'>{cards}</div>"
         parts.append(
             f"<h2>{PEAK_RU[r['peak']]}: {r['vehicles_per_hour']} авто/ч</h2>{cards}"
+            f"{recommendation(r, summary['real_plan'])}<h3>Что это даст</h3>"
             f"<ul>{''.join(f'<li>{t}</li>' for t in takeaways(r))}</ul>"
             f'<img alt="Сравнение режимов, данные в таблице ниже" src="data:image/png;base64,{img}">{_table(r)}')
     warn = "".join(f"<li>{escape(w)}</li>" for w in summary["warnings"])

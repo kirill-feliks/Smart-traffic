@@ -68,7 +68,7 @@ interval_min,approach,movement,cars,buses,trucks
 
 ## Результаты
 
-В папке `out`: `report.html`, `summary.json`, `results.csv` и графики `comparison_charts_*.png`.
+В папке `out`: `report.html` (в нём таблица, какой фазе сколько секунд поставить), `summary.json`, `results.csv` и графики `comparison_charts_*.png`.
 
 Полезные флаги: `--mode`, `--peak`, `--seed`, `--runs`, `--steps` (измеряемые секунды), `--scale` (множитель синтетического потока).
 

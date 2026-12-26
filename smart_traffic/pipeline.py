@@ -10,7 +10,7 @@ from pathlib import Path
 from .demand import measured_rates, synthetic_rates
 from .metrics import RunMetrics, compare
 from .network import Intersection
-from .signals import (AdaptiveParams, SignalPlan, build_plan, default_greens, search_fixed, stages)
+from .signals import (AdaptiveParams, SignalPlan, build_plan, default_greens, search_fixed, stage_movements, stages)
 from .simulate import Window, run_fixed_quick, run_full
 
 MODES = ("baseline", "optimized_fixed", "adaptive_traci", "adaptive_bus")
@@ -85,6 +85,8 @@ def evaluate_peak(ix: Intersection, peak: str, cfg: Config, counts: Path | None 
     return {
         "vs_fixed": {m: compare(fixed, rs) for m, rs in results.items()
                      if fixed and m.startswith("adaptive")},
+        "stages": [{"movements": stage_movements(ix, s), "min_green": s.min_green, "yellow": s.yellow,
+                    "all_red": s.all_red} for s in stage_list],
         "peak": peak, "vehicles_per_hour": round(sum(r.veh_h * (r.end - r.start) for r in rates) / window.end),
         "train_seeds": train, "test_seeds": test, "parameters": params,
         "runs": {m: [r.as_dict() for r in rs] for m, rs in results.items()},

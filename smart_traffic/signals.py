@@ -68,6 +68,14 @@ def green_indices(phases: list[Phase]) -> list[int]:
             if "y" not in st.lower() and "g" in st.lower() and dur > ALL_RED_S]
 
 
+def stage_movements(ix: Intersection, stage: Stage) -> list[tuple[str, str, str]]:
+    """(street, heading, movement) for every movement with green in this stage."""
+    green = {(a.rsplit("_", 1)[0], b.rsplit("_", 1)[0])
+             for s, (a, b) in zip(stage.state, ix.links) if s in "Gg"}
+    return [(a.street, a.heading, m) for a in ix.approaches for m, r in a.routes.items()
+            if (a.id, r[r.index(a.id) + 1]) in green]
+
+
 def protected_only(states: list[str]) -> list[str]:
     """Stop yielding turns in stages where they are permissive if another stage protects them.
 
