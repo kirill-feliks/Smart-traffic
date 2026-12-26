@@ -56,19 +56,26 @@ def draw(result: dict, path: Path) -> None:
     plt.close(fig)
 
 
+def jammed(result: dict, mode: str) -> bool:
+    """More than 2% of an hour's traffic never finished, so averages describe the jam, not the plan."""
+    return result["comparison"][mode]["unserved_veh"]["value"] > 0.02 * result["vehicles_per_hour"]
+
+
 def takeaways(result: dict) -> list[str]:
     """Plain sentences built from the numbers, including the unfavourable ones."""
     out = []
     for mode, cells in result["comparison"].items():
-        left = cells["unserved_veh"]["value"]
-        if left > 0.02 * result["vehicles_per_hour"]:
+        if jammed(result, mode):
+            left = cells["unserved_veh"]["value"]
             out.append(f"{MODE_RU[mode]}: в модели затор, не проехали {num(left)} машин. "
                        "Цифры этого режима нельзя использовать для выводов.")
-        if mode == "baseline":
+        if mode == "baseline" or jammed(result, mode):
             continue
         c = cells["wait_mean_s"]
         name = MODE_RU[mode]
-        if not c["significant"]:
+        if jammed(result, "baseline"):
+            out.append(f"{name}: среднее ожидание {num(c['value'])} с. С исходным планом не сравнивается, там затор.")
+        elif not c["significant"]:
             out.append(f"{name}: разница в среднем ожидании не доказана на этих прогонах.")
         else:
             word = "снижает" if c["delta"] < 0 else "увеличивает"
@@ -76,10 +83,10 @@ def takeaways(result: dict) -> list[str]:
                        f"({num(c['delta_pct'], True)}%, 95% интервал разницы ±{num(c['ci95'])} с).")
         worse = [METRICS[k][0].lower() for k, v in cells.items()
                  if v["significant"] and (v["delta"] > 0) == METRICS[k][2]]
-        if worse:
+        if worse and not jammed(result, "baseline"):
             out.append(f"{name}, стало хуже: {', '.join(worse)}.")
         fair = result.get("vs_fixed", {}).get(mode)
-        if fair:
+        if fair and not jammed(result, "optimized_fixed"):
             d = fair["wait_mean_s"]
             verdict = "разница не доказана" if not d["significant"] else (
                 f"ожидание {'меньше' if d['delta'] < 0 else 'больше'} на {num(abs(d['delta_pct']))}%")
@@ -142,6 +149,8 @@ def write_all(summary: dict, out: Path) -> None:
             cards = ("<p><b>Главную цифру экономии назвать нельзя:</b> действующий план светофора не задан. "
                      "Проценты ниже сравнивают режимы с условным планом SUMO. "
                      "Полезнее смотреть на строки «против подобранного плана».</p>")
+        elif others and any(jammed(r, m) for m in r["comparison"]):
+            cards = "<p><b>Главную цифру экономии назвать нельзя:</b> в одном из режимов модель в заторе.</p>"
         elif others:
             best = min(others, key=lambda m: r["comparison"][m]["wait_mean_s"]["value"])
             cards = "".join(

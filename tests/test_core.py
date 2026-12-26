@@ -2,7 +2,7 @@ import xml.etree.ElementTree as ET
 
 import pytest
 
-from smart_traffic import cli, demand, metrics, network, signals, simulate
+from smart_traffic import cli, demand, metrics, network, report, signals, simulate
 
 P = signals.AdaptiveParams(targets=(30, 12), gap=0, stretch=1.5)
 ST = [signals.Stage("Gr", 20), signals.Stage("rG", 7)]
@@ -225,3 +225,16 @@ def test_cli_with_measured_counts_and_plan(ix, tmp_path):
     assert "Измеренный поток" in html and "назвать нельзя" not in html
     plan.write_text('{"green": [1]}')
     assert cli.main([*args, "--out", str(out)]) == 1
+
+
+def test_jammed_modes_are_not_compared():
+    def run(wait, unserved):
+        values = dict.fromkeys(metrics.METRICS, 1.0) | {"wait_mean_s": wait, "unserved_veh": unserved}
+        return [metrics.RunMetrics(**values)] * 2
+    base, good, jam = run(100.0, 0), run(50.0, 0), run(20.0, 500)
+    result = {"vehicles_per_hour": 1000, "comparison": {
+        "baseline": metrics.compare(base, base), "optimized_fixed": metrics.compare(base, good),
+        "adaptive_traci": metrics.compare(base, jam)}}
+    text = " ".join(report.takeaways(result))
+    assert "Подобранный план: снижает" in text
+    assert "Адаптивный: в модели затор" in text and "Адаптивный: снижает" not in text
