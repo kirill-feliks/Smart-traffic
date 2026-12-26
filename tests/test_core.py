@@ -201,3 +201,27 @@ def test_left_turn_waits_for_its_own_stage():
     assert signals.protected_only(["GGgr", "rrGr", "rrrG"]) == ["GGrr", "rrGr", "rrrG"]
     assert signals.protected_only(["Gg", "rG"]) == ["Gr", "rG"]
     assert signals.protected_only(["Ggr", "rrG"]) == ["Ggr", "rrG"]  # nothing protects it: keep
+
+
+def test_real_plan_is_reproduced_exactly(ix):
+    plan = signals.SignalPlan([15, 7, 30, 9], yellow=4, all_red=4, min_green=[25, 7, 25, 7])
+    st = plan.apply(signals.stages(ix))
+    built = signals.build_plan(st, plan.greens)
+    assert [d for d, _ in built] == [15, 4, 4, 7, 4, 4, 30, 4, 4, 9, 4, 4]
+    assert [s.min_green for s in st] == [25, 7, 25, 7]
+    for bad in (dict(greens=[10, 10]), dict(greens=[10, 7, 10, "9"]), dict(greens=[9] * 4, yellow=1)):
+        with pytest.raises(ValueError, match="signal plan"):
+            signals.SignalPlan(**bad).check(4)
+
+
+def test_cli_with_measured_counts_and_plan(ix, tmp_path):
+    counts, plan, out = tmp_path / "c.csv", tmp_path / "p.json", tmp_path / "out"
+    rows = [f"10,{a.id},{m},{60 if m == 'through' else 12},2,1" for a in ix.approaches for m in a.routes]
+    counts.write_text("interval_min,approach,movement,cars,buses,trucks\n" + "\n".join(rows))
+    plan.write_text('{"greens": [35, 10, 25, 8], "all_red": 4}')
+    args = ["run", "--demo", "--mode", "optimized_fixed", "--counts", str(counts), "--signal-plan", str(plan)]
+    assert cli.main([*args, "--out", str(out)]) == 0
+    html = (out / "report.html").read_text(encoding="utf-8")
+    assert "Измеренный поток" in html and "назвать нельзя" not in html
+    plan.write_text('{"green": [1]}')
+    assert cli.main([*args, "--out", str(out)]) == 1

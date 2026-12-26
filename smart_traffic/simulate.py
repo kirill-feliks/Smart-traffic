@@ -121,7 +121,8 @@ class AdaptiveController:
             nxt = choose_stage(*args, hold=True)
             self.held += nxt == self.cur
         if nxt != self.cur:
-            change = transition(self.stages[self.cur].state, self.stages[nxt].state)
+            now = self.stages[self.cur]
+            change = transition(now.state, self.stages[nxt].state, now.yellow, now.all_red)
             self.pending = [s for d, s in change for _ in range(d)] + [self.stages[nxt].state]
             self.conn.trafficlight.setRedYellowGreenState(self.ix.tls_id, self.pending.pop(0))
             self.cur, self.green, self.held = nxt, 0, 0

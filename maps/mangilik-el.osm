@@ -1,0 +1,3462 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" attribution="OpenStreetMap contributors" license="http://opendatacommons.org/licenses/odbl/1-0/"><node id="1765279449" visible="true" version="15" lat="51.0834370" lon="71.4225026" />
+ <node id="1773322307" visible="true" version="2" lat="51.1001328" lon="71.4286838" />
+ <node id="1773372178" visible="true" version="5" lat="51.0956004" lon="71.4268852" />
+ <node id="1773372179" visible="true" version="9" lat="51.0954775" lon="71.4268388" />
+ <node id="1773372182" visible="true" version="4" lat="51.0955741" lon="71.4270603" />
+ <node id="1773430498" visible="true" version="2" lat="51.0959536" lon="71.4268300" />
+ <node id="1773430502" visible="true" version="2" lat="51.0961608" lon="71.4270857" />
+ <node id="1773430505" visible="true" version="3" lat="51.0957621" lon="71.4262104" />
+ <node id="1773430519" visible="true" version="2" lat="51.0960405" lon="71.4269538" />
+ <node id="1773430524" visible="true" version="4" lat="51.0958876" lon="71.4267124" />
+ <node id="1773430533" visible="true" version="3" lat="51.0958002" lon="71.4254659" />
+ <node id="1773430682" visible="true" version="6" lat="51.0954537" lon="71.4270235" />
+ <node id="1773441988" visible="true" version="1" lat="51.1023591" lon="71.4294767" />
+ <node id="1773441997" visible="true" version="2" lat="51.1023584" lon="71.4293034" />
+ <node id="2505673145" visible="true" version="7" lat="51.0903655" lon="71.4348380" />
+ <node id="2505673175" visible="true" version="11" lat="51.0903041" lon="71.4310609" />
+ <node id="2505673198" visible="true" version="4" lat="51.0904760" lon="71.4338712" />
+ <node id="2505673306" visible="true" version="3" lat="51.0906878" lon="71.4323082" />
+ <node id="2505673403" visible="true" version="4" lat="51.0908531" lon="71.4312545" />
+ <node id="2505673544" visible="true" version="5" lat="51.0910227" lon="71.4299926" />
+ <node id="2505673638" visible="true" version="2" lat="51.0912286" lon="71.4298097" />
+ <node id="2505673689" visible="true" version="4" lat="51.0912172" lon="71.4314374" />
+ <node id="2505673856" visible="true" version="4" lat="51.0914419" lon="71.4298764" />
+ <node id="2505673937" visible="true" version="3" lat="51.0917108" lon="71.4318824" />
+ <node id="2505673995" visible="true" version="3" lat="51.0918784" lon="71.4314546" />
+ <node id="2505674037" visible="true" version="1" lat="51.0919806" lon="71.4323134" />
+ <node id="2505674051" visible="true" version="3" lat="51.0920781" lon="71.4301014" />
+ <node id="2505674093" visible="true" version="3" lat="51.0922550" lon="71.4328185" />
+ <node id="2505674130" visible="true" version="3" lat="51.0924293" lon="71.4324859" />
+ <node id="2505674133" visible="true" version="2" lat="51.0924333" lon="71.4332815" />
+ <node id="2505674163" visible="true" version="3" lat="51.0925490" lon="71.4338020" />
+ <node id="2505674176" visible="true" version="3" lat="51.0926148" lon="71.4345281" />
+ <node id="2505674178" visible="true" version="5" lat="51.0925681" lon="71.4356751" />
+ <node id="2505674184" visible="true" version="3" lat="51.0926739" lon="71.4346866" />
+ <node id="2505674186" visible="true" version="3" lat="51.0926349" lon="71.4346489" />
+ <node id="2505674202" visible="true" version="3" lat="51.0927317" lon="71.4303482" />
+ <node id="2505674250" visible="true" version="3" lat="51.0929492" lon="71.4335950" />
+ <node id="2505674270" visible="true" version="4" lat="51.0933777" lon="71.4305722" />
+ <node id="2505674296" visible="true" version="3" lat="51.0940768" lon="71.4307947" />
+ <node id="2505674297" visible="true" version="3" lat="51.0941265" lon="71.4315820" />
+ <node id="2505674298" visible="true" version="3" lat="51.0941973" lon="71.4310576" />
+ <node id="2506348907" visible="true" version="4" lat="51.0946208" lon="71.4267268" />
+ <node id="2506348908" visible="true" version="3" lat="51.0946224" lon="71.4265325" />
+ <node id="2506348909" visible="true" version="2" lat="51.0948038" lon="71.4269140" />
+ <node id="2506348910" visible="true" version="2" lat="51.0948509" lon="71.4264777" />
+ <node id="2506348912" visible="true" version="3" lat="51.0949695" lon="71.4270357" />
+ <node id="2506348913" visible="true" version="2" lat="51.0950347" lon="71.4264726" />
+ <node id="2506348915" visible="true" version="5" lat="51.0950575" lon="71.4297142" />
+ <node id="2506348918" visible="true" version="5" lat="51.0951625" lon="71.4272377">
+  <tag k="crossing" v="marked" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="2506348923" visible="true" version="5" lat="51.0952270" lon="71.4286256" />
+ <node id="2506348925" visible="true" version="3" lat="51.0952624" lon="71.4276257" />
+ <node id="2506348927" visible="true" version="2" lat="51.0952421" lon="71.4264220" />
+ <node id="2506348929" visible="true" version="5" lat="51.0953661" lon="71.4285189" />
+ <node id="2506348931" visible="true" version="2" lat="51.0954124" lon="71.4261851" />
+ <node id="2506348933" visible="true" version="3" lat="51.0955338" lon="71.4278041" />
+ <node id="2506348935" visible="true" version="4" lat="51.0956430" lon="71.4254645" />
+ <node id="2506348937" visible="true" version="5" lat="51.0957398" lon="71.4273177">
+  <tag k="crossing" v="marked" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="2506348939" visible="true" version="2" lat="51.0958945" lon="71.4272153" />
+ <node id="2506348941" visible="true" version="3" lat="51.0959748" lon="71.4272030" />
+ <node id="2639834706" visible="true" version="3" lat="51.0962477" lon="71.4212469" />
+ <node id="2639834716" visible="true" version="6" lat="51.0963874" lon="71.4211945" />
+ <node id="2639882436" visible="true" version="2" lat="51.0962583" lon="71.4271206" />
+ <node id="2639882455" visible="true" version="3" lat="51.0994729" lon="71.4282708" />
+ <node id="2639882468" visible="true" version="3" lat="51.1005166" lon="71.4286443" />
+ <node id="2639996510" visible="true" version="9" lat="51.0949149" lon="71.4330369" />
+ <node id="2641042221" visible="true" version="4" lat="51.0839101" lon="71.4228838" />
+ <node id="2641042223" visible="true" version="2" lat="51.0847038" lon="71.4229558" />
+ <node id="2641042226" visible="true" version="4" lat="51.0854131" lon="71.4234230" />
+ <node id="2641042228" visible="true" version="2" lat="51.0862317" lon="71.4235067" />
+ <node id="2641042233" visible="true" version="5" lat="51.0873960" lon="71.4241338" />
+ <node id="2641042235" visible="true" version="2" lat="51.0880730" lon="71.4241707" />
+ <node id="2641042237" visible="true" version="2" lat="51.0893532" lon="71.4251248" />
+ <node id="2641042238" visible="true" version="6" lat="51.0897897" lon="71.4249933" />
+ <node id="2641042240" visible="true" version="2" lat="51.0905581" lon="71.4250668" />
+ <node id="2641042241" visible="true" version="1" lat="51.0906921" lon="71.4256110" />
+ <node id="2641042244" visible="true" version="2" lat="51.0913803" lon="71.4251041" />
+ <node id="2641042245" visible="true" version="5" lat="51.0916471" lon="71.4256597" />
+ <node id="2641042246" visible="true" version="2" lat="51.0920312" lon="71.4260966" />
+ <node id="2641042247" visible="true" version="2" lat="51.0924613" lon="71.4257531" />
+ <node id="2641042249" visible="true" version="1" lat="51.0935934" lon="71.4266551" />
+ <node id="2641042251" visible="true" version="4" lat="51.0940523" lon="71.4265228" />
+ <node id="2641042252" visible="true" version="2" lat="51.0941905" lon="71.4263767" />
+ <node id="2641042253" visible="true" version="3" lat="51.0947365" lon="71.4270638" />
+ <node id="2671190791" visible="true" version="2" lat="51.0991857" lon="71.4283465" />
+ <node id="3311899153" visible="true" version="13" lat="51.0911260" lon="71.4252809" />
+ <node id="3311899154" visible="true" version="16" lat="51.0910994" lon="71.4254662" />
+ <node id="3513966417" visible="true" version="5" lat="51.0998663" lon="71.4285965" />
+ <node id="3513966418" visible="true" version="7" lat="51.0998945" lon="71.4284214" />
+ <node id="4015027244" visible="true" version="4" lat="51.0843702" lon="71.4228356" />
+ <node id="4382872221" visible="true" version="7" lat="51.0949590" lon="71.4303525" />
+ <node id="4382872222" visible="true" version="8" lat="51.0951002" lon="71.4303845" />
+ <node id="4382992189" visible="true" version="6" lat="51.0946201" lon="71.4337144" />
+ <node id="4463429074" visible="true" version="10" lat="51.1000367" lon="71.4219927" />
+ <node id="4463429075" visible="true" version="10" lat="51.0993622" lon="71.4217501" />
+ <node id="4463429077" visible="true" version="7" lat="51.0980388" lon="71.4212653" />
+ <node id="4463429080" visible="true" version="11" lat="51.1007415" lon="71.4222473" />
+ <node id="4463429100" visible="true" version="14" lat="51.0906263" lon="71.4287669">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="4514818706" visible="true" version="5" lat="51.0905509" lon="71.4204719" />
+ <node id="4514818708" visible="true" version="5" lat="51.0902302" lon="71.4206383" />
+ <node id="4514818709" visible="true" version="5" lat="51.0898254" lon="71.4207705" />
+ <node id="4514818710" visible="true" version="5" lat="51.0885560" lon="71.4205921" />
+ <node id="4514818711" visible="true" version="6" lat="51.0880016" lon="71.4202348" />
+ <node id="4514820565" visible="true" version="5" lat="51.0915826" lon="71.4198400" />
+ <node id="4514820567" visible="true" version="4" lat="51.0922663" lon="71.4195228" />
+ <node id="4514820569" visible="true" version="5" lat="51.0934840" lon="71.4194288" />
+ <node id="4514846286" visible="true" version="9" lat="51.0905433" lon="71.4206788" />
+ <node id="4514846287" visible="true" version="8" lat="51.0915360" lon="71.4229064" />
+ <node id="4514847890" visible="true" version="7" lat="51.0908217" lon="71.4226510" />
+ <node id="4520064803" visible="true" version="4" lat="51.0883801" lon="71.4205022" />
+ <node id="4520064805" visible="true" version="4" lat="51.0931212" lon="71.4193836" />
+ <node id="4520064807" visible="true" version="5" lat="51.0937109" lon="71.4194882">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="4522520707" visible="true" version="8" lat="51.0886763" lon="71.4206412" />
+ <node id="4522520723" visible="true" version="5" lat="51.0911352" lon="71.4200952" />
+ <node id="4527619019" visible="true" version="7" lat="51.0932423" lon="71.4235166" />
+ <node id="4527619020" visible="true" version="7" lat="51.0938345" lon="71.4195309" />
+ <node id="4539404421" visible="true" version="4" lat="51.0929571" lon="71.4195832" />
+ <node id="4539404423" visible="true" version="4" lat="51.0928107" lon="71.4194096" />
+ <node id="4539404424" visible="true" version="4" lat="51.0925351" lon="71.4194495" />
+ <node id="4539404425" visible="true" version="3" lat="51.0926325" lon="71.4196199" />
+ <node id="4539404429" visible="true" version="6" lat="51.0936869" lon="71.4196716">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="4539404430" visible="true" version="3" lat="51.0935523" lon="71.4196301" />
+ <node id="4539404431" visible="true" version="3" lat="51.0932296" lon="71.4195778" />
+ <node id="4539404432" visible="true" version="7" lat="51.0920553" lon="71.4198178" />
+ <node id="4539404433" visible="true" version="4" lat="51.0916830" lon="71.4199836" />
+ <node id="4539404436" visible="true" version="5" lat="51.0901185" lon="71.4208670" />
+ <node id="4539404439" visible="true" version="6" lat="51.0886184" lon="71.4207928" />
+ <node id="4539404440" visible="true" version="5" lat="51.0883226" lon="71.4206301" />
+ <node id="4539404441" visible="true" version="5" lat="51.0880209" lon="71.4204046" />
+ <node id="4540635016" visible="true" version="3" lat="51.0889968" lon="71.4207594" />
+ <node id="4540635017" visible="true" version="5" lat="51.0888764" lon="71.4208834" />
+ <node id="4540635018" visible="true" version="3" lat="51.0891178" lon="71.4207894" />
+ <node id="4540635019" visible="true" version="4" lat="51.0891388" lon="71.4209502" />
+ <node id="4540635020" visible="true" version="3" lat="51.0895559" lon="71.4208111" />
+ <node id="4540635021" visible="true" version="5" lat="51.0894316" lon="71.4209756" />
+ <node id="4540635022" visible="true" version="3" lat="51.0901156" lon="71.4206844" />
+ <node id="4540635023" visible="true" version="5" lat="51.0897320" lon="71.4209578" />
+ <node id="4540635025" visible="true" version="4" lat="51.0902364" lon="71.4208201" />
+ <node id="4540635026" visible="true" version="2" lat="51.0919637" lon="71.4196361" />
+ <node id="4540635027" visible="true" version="3" lat="51.0923732" lon="71.4196855" />
+ <node id="4540672718" visible="true" version="7" lat="51.0878883" lon="71.4202902" />
+ <node id="4540672719" visible="true" version="4" lat="51.0879417" lon="71.4201785" />
+ <node id="4794856836" visible="true" version="6" lat="51.0938036" lon="71.4197157">
+  <tag k="highway" v="traffic_signals" />
+ </node>
+ <node id="4794856843" visible="true" version="11" lat="51.0964929" lon="71.4204954" />
+ <node id="4794856851" visible="true" version="11" lat="51.1007590" lon="71.4220191" />
+ <node id="4912601624" visible="true" version="6" lat="51.0989120" lon="71.4354068" />
+ <node id="4912601625" visible="true" version="6" lat="51.0990432" lon="71.4344901" />
+ <node id="4912601627" visible="true" version="5" lat="51.0992521" lon="71.4330518" />
+ <node id="4912601628" visible="true" version="4" lat="51.1004166" lon="71.4334070" />
+ <node id="4958314528" visible="true" version="6" lat="51.0954209" lon="71.4337244" />
+ <node id="4958314530" visible="true" version="6" lat="51.0967577" lon="71.4354953" />
+ <node id="4958326763" visible="true" version="4" lat="51.0939469" lon="71.4283394" />
+ <node id="4958326764" visible="true" version="2" lat="51.0941570" lon="71.4268521" />
+ <node id="4958326769" visible="true" version="6" lat="51.0956330" lon="71.4305729" />
+ <node id="4958326771" visible="true" version="5" lat="51.0960525" lon="71.4323423" />
+ <node id="4958326774" visible="true" version="5" lat="51.0960604" lon="71.4307193" />
+ <node id="4958326775" visible="true" version="4" lat="51.0962802" lon="71.4307938" />
+ <node id="4958326781" visible="true" version="5" lat="51.0950258" lon="71.4309050" />
+ <node id="4958376447" visible="true" version="7" lat="51.1002720" lon="71.4218367" />
+ <node id="4958376492" visible="true" version="2" lat="51.0955622" lon="71.4276850" />
+ <node id="4958376495" visible="true" version="8" lat="51.0951877" lon="71.4297869" />
+ <node id="5000466950" visible="true" version="3" lat="51.0904691" lon="71.4207168" />
+ <node id="5000466951" visible="true" version="1" lat="51.0904228" lon="71.4205470" />
+ <node id="5000466952" visible="true" version="3" lat="51.0903947" lon="71.4207538" />
+ <node id="5000466953" visible="true" version="1" lat="51.0903572" lon="71.4205800" />
+ <node id="5034867037" visible="true" version="1" lat="51.0956409" lon="71.4274862" />
+ <node id="5034867038" visible="true" version="1" lat="51.0957976" lon="71.4272690" />
+ <node id="5070894909" visible="true" version="9" lat="51.1008144" lon="71.4220352" />
+ <node id="5070894913" visible="true" version="10" lat="51.1007932" lon="71.4222682" />
+ <node id="5078375616" visible="true" version="2" lat="51.0968487" lon="71.4179921" />
+ <node id="5151323725" visible="true" version="3" lat="51.0916476" lon="71.4229391" />
+ <node id="5263379738" visible="true" version="9" lat="51.0867747" lon="71.4239277" />
+ <node id="5281680461" visible="true" version="5" lat="51.0994098" lon="71.4319275" />
+ <node id="5281680462" visible="true" version="5" lat="51.0968128" lon="71.4354973" />
+ <node id="5281680463" visible="true" version="4" lat="51.0975054" lon="71.4341804" />
+ <node id="5281680464" visible="true" version="5" lat="51.0976795" lon="71.4335702" />
+ <node id="5306183815" visible="true" version="8" lat="51.0989242" lon="71.4213654" />
+ <node id="5542345041" visible="true" version="2" lat="51.0976155" lon="71.4338786" />
+ <node id="5542345042" visible="true" version="3" lat="51.0971055" lon="71.4349650" />
+ <node id="5542502138" visible="true" version="3" lat="51.0917003" lon="71.4342748" />
+ <node id="5542502139" visible="true" version="3" lat="51.0918528" lon="71.4341449" />
+ <node id="5542502140" visible="true" version="3" lat="51.0918698" lon="71.4339814" />
+ <node id="5542502141" visible="true" version="3" lat="51.0918242" lon="71.4337770" />
+ <node id="5542502142" visible="true" version="3" lat="51.0917338" lon="71.4335191" />
+ <node id="5542502143" visible="true" version="3" lat="51.0916402" lon="71.4332849" />
+ <node id="5542502144" visible="true" version="2" lat="51.0915923" lon="71.4331772" />
+ <node id="5542502145" visible="true" version="2" lat="51.0914936" lon="71.4330176" />
+ <node id="5542502146" visible="true" version="2" lat="51.0913635" lon="71.4328447" />
+ <node id="5542502147" visible="true" version="2" lat="51.0911972" lon="71.4326581" />
+ <node id="5542502148" visible="true" version="1" lat="51.0909999" lon="71.4325046" />
+ <node id="5542502161" visible="true" version="5" lat="51.0935323" lon="71.4298225" />
+ <node id="5542502162" visible="true" version="4" lat="51.0910515" lon="71.4299086" />
+ <node id="5700289568" visible="true" version="5" lat="51.0886577" lon="71.4281105" />
+ <node id="5700289578" visible="true" version="2" lat="51.0910926" lon="71.4298653" />
+ <node id="5700289579" visible="true" version="2" lat="51.0911503" lon="71.4298197" />
+ <node id="5734267064" visible="true" version="7" lat="51.0963634" lon="71.4204588" />
+ <node id="5760644804" visible="true" version="4" lat="51.0875285" lon="71.4214859" />
+ <node id="5760645125" visible="true" version="2" lat="51.0942974" lon="71.4197154" />
+ <node id="5760645128" visible="true" version="2" lat="51.0950368" lon="71.4199400" />
+ <node id="5761276262" visible="true" version="6" lat="51.0834127" lon="71.4227029" />
+ <node id="5791944334" visible="true" version="3" lat="51.0888047" lon="71.4219567" />
+ <node id="5791944339" visible="true" version="5" lat="51.0895459" lon="71.4222033" />
+ <node id="5791944340" visible="true" version="3" lat="51.0892457" lon="71.4221243" />
+ <node id="5791944345" visible="true" version="4" lat="51.0906188" lon="71.4225939" />
+ <node id="5880883100" visible="true" version="5" lat="51.0935729" lon="71.4212693" />
+ <node id="5884050806" visible="true" version="4" lat="51.0868028" lon="71.4237289" />
+ <node id="6003991948" visible="true" version="5" lat="51.0963627" lon="71.4349709" />
+ <node id="6003994751" visible="true" version="5" lat="51.0952398" lon="71.4334647" />
+ <node id="6041187375" visible="true" version="5" lat="51.1003847" lon="71.4336395" />
+ <node id="6041187376" visible="true" version="6" lat="51.1005451" lon="71.4323376" />
+ <node id="6512476489" visible="true" version="2" lat="51.0952203" lon="71.4274000" />
+ <node id="6512476490" visible="true" version="1" lat="51.0955290" lon="71.4258228" />
+ <node id="6512476491" visible="true" version="1" lat="51.0953299" lon="71.4263184" />
+ <node id="6512492095" visible="true" version="1" lat="51.0903955" lon="71.4255051" />
+ <node id="6512577284" visible="true" version="2" lat="51.0878436" lon="71.4240880" />
+ <node id="6512848756" visible="true" version="1" lat="51.0896576" lon="71.4252418" />
+ <node id="6512858512" visible="true" version="2" lat="51.0916875" lon="71.4260376">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6512858530" visible="true" version="1" lat="51.0916954" lon="71.4259777" />
+ <node id="6512858531" visible="true" version="2" lat="51.0914839" lon="71.4274406" />
+ <node id="6512858537" visible="true" version="5" lat="51.0914828" lon="71.4228869" />
+ <node id="6512924213" visible="true" version="3" lat="51.0901136" lon="71.4251095" />
+ <node id="6512924214" visible="true" version="2" lat="51.0903151" lon="71.4252296" />
+ <node id="6512924215" visible="true" version="1" lat="51.0906918" lon="71.4254311" />
+ <node id="6512924216" visible="true" version="2" lat="51.0907808" lon="71.4255055" />
+ <node id="6512924217" visible="true" version="2" lat="51.0908658" lon="71.4256102" />
+ <node id="6512924218" visible="true" version="1" lat="51.0909041" lon="71.4256860" />
+ <node id="6512924219" visible="true" version="8" lat="51.0909852" lon="71.4262711" />
+ <node id="6528175167" visible="true" version="6" lat="51.0954331" lon="71.4271667">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528175170" visible="true" version="6" lat="51.0955518" lon="71.4272058">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528175173" visible="true" version="3" lat="51.0956257" lon="71.4267058">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528175176" visible="true" version="5" lat="51.0954997" lon="71.4266593">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528175181" visible="true" version="2" lat="51.0958520" lon="71.4266438">
+  <tag k="crossing" v="marked" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528175182" visible="true" version="1" lat="51.0957964" lon="71.4264515" />
+ <node id="6528177222" visible="true" version="7" lat="51.0911525" lon="71.4251029">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528198378" visible="true" version="4" lat="51.0909351" lon="71.4252016">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528198379" visible="true" version="5" lat="51.0908994" lon="71.4253987">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528202278" visible="true" version="5" lat="51.0912488" lon="71.4253167">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="6528202279" visible="true" version="4" lat="51.0912285" lon="71.4255081">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528205364" visible="true" version="6" lat="51.0963121" lon="71.4207973">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528205365" visible="true" version="5" lat="51.0964315" lon="71.4208414">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528205366" visible="true" version="6" lat="51.0965180" lon="71.4203204">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528205367" visible="true" version="6" lat="51.0963866" lon="71.4202788">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528205370" visible="true" version="6" lat="51.0962073" lon="71.4205867">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528205371" visible="true" version="6" lat="51.0962331" lon="71.4203996">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528212461" visible="true" version="2" lat="51.0908926" lon="71.4256632">
+  <tag k="crossing" v="marked" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528219686" visible="true" version="4" lat="51.0953778" lon="71.4268031">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528219687" visible="true" version="5" lat="51.0953530" lon="71.4269884">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528221685" visible="true" version="4" lat="51.0956410" lon="71.4270841">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528221686" visible="true" version="4" lat="51.0956650" lon="71.4269083">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528231831" visible="true" version="6" lat="51.0913134" lon="71.4240234" />
+ <node id="6528231832" visible="true" version="3" lat="51.0912077" lon="71.4243404" />
+ <node id="6528231833" visible="true" version="3" lat="51.0911690" lon="71.4245911" />
+ <node id="6528231834" visible="true" version="2" lat="51.0911421" lon="71.4247923" />
+ <node id="6528231835" visible="true" version="2" lat="51.0911050" lon="71.4248808" />
+ <node id="6528231836" visible="true" version="2" lat="51.0910663" lon="71.4249398" />
+ <node id="6528231837" visible="true" version="2" lat="51.0910536" lon="71.4249572" />
+ <node id="6528231838" visible="true" version="2" lat="51.0910023" lon="71.4250149" />
+ <node id="6528231839" visible="true" version="2" lat="51.0909458" lon="71.4250537" />
+ <node id="6528231840" visible="true" version="2" lat="51.0908809" lon="71.4250712" />
+ <node id="6528231841" visible="true" version="1" lat="51.0908035" lon="71.4250417" />
+ <node id="6528231842" visible="true" version="1" lat="51.0907563" lon="71.4250417" />
+ <node id="6528231843" visible="true" version="1" lat="51.0906569" lon="71.4250390" />
+ <node id="6528231845" visible="true" version="2" lat="51.0910335" lon="71.4249728">
+  <tag k="crossing" v="marked" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528231846" visible="true" version="2" lat="51.0917151" lon="71.4254841" />
+ <node id="6528231847" visible="true" version="2" lat="51.0914630" lon="71.4252736" />
+ <node id="6528231848" visible="true" version="3" lat="51.0914039" lon="71.4251440" />
+ <node id="6528231849" visible="true" version="3" lat="51.0913619" lon="71.4250729" />
+ <node id="6528231850" visible="true" version="4" lat="51.0913230" lon="71.4248612" />
+ <node id="6528231851" visible="true" version="4" lat="51.0913287" lon="71.4246885" />
+ <node id="6528231852" visible="true" version="4" lat="51.0913361" lon="71.4245385" />
+ <node id="6528231854" visible="true" version="6" lat="51.0913420" lon="71.4250111">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528238490" visible="true" version="6" lat="51.1005893" lon="71.4219584">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528238493" visible="true" version="7" lat="51.1005583" lon="71.4221806">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528258798" visible="true" version="7" lat="51.0969693" lon="71.4171744">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528258801" visible="true" version="7" lat="51.0968410" lon="71.4171374">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6528275715" visible="true" version="3" lat="51.0913304" lon="71.4249645" />
+ <node id="6528279412" visible="true" version="7" lat="51.0967149" lon="71.4205709">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6531725668" visible="true" version="6" lat="51.0949977" lon="71.4300917">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6531738126" visible="true" version="6" lat="51.0951345" lon="71.4301424">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6544711089" visible="true" version="4" lat="51.0946886" lon="71.4302612">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6552674867" visible="true" version="3" lat="51.0835470" lon="71.4225388">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6552674868" visible="true" version="4" lat="51.0835194" lon="71.4227437">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6557264909" visible="true" version="4" lat="51.1000458" lon="71.4284758">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6557264910" visible="true" version="4" lat="51.1000218" lon="71.4286443">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6557264913" visible="true" version="6" lat="51.0997653" lon="71.4285564">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6557264914" visible="true" version="6" lat="51.0997878" lon="71.4283863">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="6878674402" visible="true" version="7" lat="51.0950500" lon="71.4365612" />
+ <node id="6878674404" visible="true" version="2" lat="51.0944494" lon="71.4349473" />
+ <node id="6878674405" visible="true" version="1" lat="51.0944735" lon="71.4352781" />
+ <node id="6878674406" visible="true" version="2" lat="51.0944571" lon="71.4355834" />
+ <node id="6878674407" visible="true" version="2" lat="51.0944554" lon="71.4358024" />
+ <node id="6878674408" visible="true" version="2" lat="51.0944966" lon="71.4359600" />
+ <node id="6878674409" visible="true" version="3" lat="51.0946915" lon="71.4361742" />
+ <node id="6878674410" visible="true" version="3" lat="51.0950196" lon="71.4365490" />
+ <node id="6878678587" visible="true" version="5" lat="51.0933513" lon="71.4359543" />
+ <node id="6878678588" visible="true" version="5" lat="51.0928474" lon="71.4357778" />
+ <node id="6878678592" visible="true" version="3" lat="51.0935581" lon="71.4358082" />
+ <node id="6878678596" visible="true" version="2" lat="51.0936246" lon="71.4358118" />
+ <node id="6878678597" visible="true" version="2" lat="51.0938436" lon="71.4358359" />
+ <node id="6878678598" visible="true" version="1" lat="51.0940389" lon="71.4357287" />
+ <node id="6878678599" visible="true" version="1" lat="51.0941198" lon="71.4354068" />
+ <node id="6878678600" visible="true" version="1" lat="51.0942006" lon="71.4351225" />
+ <node id="6878678601" visible="true" version="2" lat="51.0943220" lon="71.4348364" />
+ <node id="6878736232" visible="true" version="3" lat="51.0973479" lon="71.4210143" />
+ <node id="6878736279" visible="true" version="9" lat="51.0913931" lon="71.4234888" />
+ <node id="6878864227" visible="true" version="4" lat="51.0981108" lon="71.4210697" />
+ <node id="6878864229" visible="true" version="3" lat="51.0974222" lon="71.4208244" />
+ <node id="6884054682" visible="true" version="4" lat="51.1007570" lon="71.4225338" />
+ <node id="7028012234" visible="true" version="5" lat="51.0896987" lon="71.4354452" />
+ <node id="7028012235" visible="true" version="3" lat="51.0898467" lon="71.4352204" />
+ <node id="7028012236" visible="true" version="2" lat="51.0898948" lon="71.4351198" />
+ <node id="7028012237" visible="true" version="4" lat="51.0899292" lon="71.4350689">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="7028012238" visible="true" version="2" lat="51.0900110" lon="71.4350125" />
+ <node id="7028012239" visible="true" version="2" lat="51.0900877" lon="71.4349817" />
+ <node id="7028012250" visible="true" version="6" lat="51.0899507" lon="71.4336810" />
+ <node id="7028012259" visible="true" version="4" lat="51.0903087" lon="71.4346768" />
+ <node id="7028012260" visible="true" version="3" lat="51.0902654" lon="71.4346316" />
+ <node id="7028012261" visible="true" version="3" lat="51.0901609" lon="71.4345700" />
+ <node id="7028012262" visible="true" version="6" lat="51.0900704" lon="71.4345016" />
+ <node id="7028012263" visible="true" version="5" lat="51.0899858" lon="71.4342923" />
+ <node id="7028012265" visible="true" version="3" lat="51.0903941" lon="71.4345240" />
+ <node id="7155996905" visible="true" version="3" lat="51.0941461" lon="71.4269406" />
+ <node id="7155996906" visible="true" version="3" lat="51.0947799" lon="71.4271821" />
+ <node id="7518531711" visible="true" version="2" lat="51.0917863" lon="71.4342397" />
+ <node id="7518531712" visible="true" version="2" lat="51.0923847" lon="71.4326602" />
+ <node id="7518531713" visible="true" version="2" lat="51.0941661" lon="71.4309101" />
+ <node id="7518531714" visible="true" version="2" lat="51.0918245" lon="71.4316262" />
+ <node id="7518531724" visible="true" version="2" lat="51.0928659" lon="71.4336490" />
+ <node id="7518531725" visible="true" version="2" lat="51.0929928" lon="71.4334888" />
+ <node id="7691265114" visible="true" version="3" lat="51.0997120" lon="71.4320428" />
+ <node id="7695060984" visible="true" version="5" lat="51.0937332" lon="71.4213773" />
+ <node id="7695089385" visible="true" version="1" lat="51.0956578" lon="71.4203696" />
+ <node id="7699045079" visible="true" version="2" lat="51.0946356" lon="71.4299905" />
+ <node id="7699045080" visible="true" version="4" lat="51.0939071" lon="71.4297069" />
+ <node id="7699045081" visible="true" version="4" lat="51.0939136" lon="71.4294136" />
+ <node id="7699045082" visible="true" version="2" lat="51.0939696" lon="71.4281703" />
+ <node id="7699045084" visible="true" version="5" lat="51.0938110" lon="71.4291812" />
+ <node id="7699052187" visible="true" version="2" lat="51.0940238" lon="71.4278451" />
+ <node id="7699349822" visible="true" version="6" lat="51.0954426" lon="71.4364281" />
+ <node id="7699349830" visible="true" version="6" lat="51.0957485" lon="71.4341567" />
+ <node id="7701510853" visible="true" version="4" lat="51.0917768" lon="71.4291660" />
+ <node id="7701510854" visible="true" version="2" lat="51.0919716" lon="71.4276223" />
+ <node id="7701510855" visible="true" version="2" lat="51.0917756" lon="71.4275512" />
+ <node id="7800168947" visible="true" version="1" lat="51.0981782" lon="71.4278076" />
+ <node id="7800221020" visible="true" version="1" lat="51.0972348" lon="71.4276607" />
+ <node id="7851472464" visible="true" version="2" lat="51.1006336" lon="71.4338207" />
+ <node id="7851472482" visible="true" version="4" lat="51.0983544" lon="71.4315498" />
+ <node id="7851472484" visible="true" version="4" lat="51.0978091" lon="71.4313434" />
+ <node id="7851496886" visible="true" version="3" lat="51.0969880" lon="71.4310268" />
+ <node id="7851496889" visible="true" version="3" lat="51.0988794" lon="71.4356352" />
+ <node id="7851496894" visible="true" version="5" lat="51.1011960" lon="71.4340296" />
+ <node id="7851496896" visible="true" version="1" lat="51.1002117" lon="71.4322213" />
+ <node id="8080506088" visible="true" version="2" lat="51.0988719" lon="71.4340558" />
+ <node id="8080506089" visible="true" version="4" lat="51.0990934" lon="71.4341390" />
+ <node id="8087530293" visible="true" version="3" lat="51.0967695" lon="71.4309490" />
+ <node id="8087530294" visible="true" version="4" lat="51.0963897" lon="71.4335815" />
+ <node id="8087530295" visible="true" version="2" lat="51.0975612" lon="71.4340156" />
+ <node id="8087530296" visible="true" version="2" lat="51.0958871" lon="71.4334120" />
+ <node id="8087530297" visible="true" version="2" lat="51.0970828" lon="71.4338391" />
+ <node id="8087530298" visible="true" version="2" lat="51.0974399" lon="71.4312140" />
+ <node id="8087530299" visible="true" version="4" lat="51.0965269" lon="71.4326615" />
+ <node id="8087530302" visible="true" version="3" lat="51.0971536" lon="71.4333080" />
+ <node id="8087530303" visible="true" version="4" lat="51.0972226" lon="71.4328816" />
+ <node id="8087530304" visible="true" version="3" lat="51.0960858" lon="71.4320879" />
+ <node id="8087530305" visible="true" version="3" lat="51.0977762" lon="71.4326473" />
+ <node id="8087530306" visible="true" version="4" lat="51.0965825" lon="71.4322619" />
+ <node id="8087530307" visible="true" version="6" lat="51.0972798" lon="71.4324778" />
+ <node id="8087530308" visible="true" version="2" lat="51.0970424" lon="71.4324263" />
+ <node id="8087530310" visible="true" version="3" lat="51.0966777" lon="71.4316718" />
+ <node id="8087530312" visible="true" version="3" lat="51.0963779" lon="71.4321975" />
+ <node id="8087530313" visible="true" version="4" lat="51.0959587" lon="71.4329532" />
+ <node id="8087530316" visible="true" version="3" lat="51.0959088" lon="71.4332923" />
+ <node id="8087530317" visible="true" version="6" lat="51.0957764" lon="71.4341891" />
+ <node id="8087530318" visible="true" version="2" lat="51.0970224" lon="71.4343998" />
+ <node id="8087530319" visible="true" version="3" lat="51.0967883" lon="71.4348328" />
+ <node id="8087530320" visible="true" version="4" lat="51.0963013" lon="71.4342494" />
+ <node id="8087530321" visible="true" version="4" lat="51.0963947" lon="71.4344090" />
+ <node id="8087530322" visible="true" version="6" lat="51.0962078" lon="71.4347322" />
+ <node id="8087932984" visible="true" version="2" lat="51.0927517" lon="71.4263524" />
+ <node id="8087932987" visible="true" version="2" lat="51.0930560" lon="71.4264613" />
+ <node id="8091813360" visible="true" version="3" lat="51.1004328" lon="71.4336989" />
+ <node id="8114261198" visible="true" version="3" lat="51.1003505" lon="71.4254988" />
+ <node id="8919424392" visible="true" version="2" lat="51.0965245" lon="71.4351810" />
+ <node id="8961904170" visible="true" version="3" lat="51.0934776" lon="71.4301677" />
+ <node id="8961904171" visible="true" version="3" lat="51.0934999" lon="71.4300256" />
+ <node id="9432370384" visible="true" version="1" lat="51.0873575" lon="71.4241206" />
+ <node id="9432370400" visible="true" version="1" lat="51.0860321" lon="71.4236451" />
+ <node id="9873821313" visible="true" version="6" lat="51.0908467" lon="71.4272450" />
+ <node id="9873827868" visible="true" version="1" lat="51.0866616" lon="71.4238849" />
+ <node id="9873827869" visible="true" version="1" lat="51.0866905" lon="71.4236854" />
+ <node id="9879297289" visible="true" version="1" lat="51.1015750" lon="71.4291974" />
+ <node id="9879297294" visible="true" version="1" lat="51.1003566" lon="71.4287635" />
+ <node id="9879297295" visible="true" version="2" lat="51.1001269" lon="71.4287636" />
+ <node id="9879297296" visible="true" version="2" lat="51.1000343" lon="71.4288200" />
+ <node id="9879297297" visible="true" version="2" lat="51.0999572" lon="71.4289682" />
+ <node id="9879297298" visible="true" version="2" lat="51.0999100" lon="71.4291412" />
+ <node id="9879297299" visible="true" version="2" lat="51.0998528" lon="71.4294322" />
+ <node id="9879297300" visible="true" version="3" lat="51.0997197" lon="71.4297527" />
+ <node id="9879297301" visible="true" version="3" lat="51.0997088" lon="71.4298382" />
+ <node id="9879297302" visible="true" version="2" lat="51.0997345" lon="71.4292740" />
+ <node id="9879297303" visible="true" version="2" lat="51.0997403" lon="71.4290681" />
+ <node id="9879297304" visible="true" version="2" lat="51.0997282" lon="71.4288582" />
+ <node id="9879297305" visible="true" version="2" lat="51.0996688" lon="71.4286792" />
+ <node id="9879297306" visible="true" version="2" lat="51.0995980" lon="71.4286114" />
+ <node id="9879297307" visible="true" version="2" lat="51.0994266" lon="71.4285155" />
+ <node id="9879297308" visible="true" version="2" lat="51.0993605" lon="71.4284706" />
+ <node id="9879297309" visible="true" version="1" lat="51.0992073" lon="71.4283542" />
+ <node id="9879297310" visible="true" version="3" lat="51.1000017" lon="71.4277595" />
+ <node id="9879297311" visible="true" version="1" lat="51.1000027" lon="71.4280924" />
+ <node id="9879297312" visible="true" version="1" lat="51.1000279" lon="71.4282010" />
+ <node id="9879297313" visible="true" version="3" lat="51.1000640" lon="71.4283166">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="9879297314" visible="true" version="1" lat="51.1001105" lon="71.4283580" />
+ <node id="9879297315" visible="true" version="1" lat="51.1001972" lon="71.4284290" />
+ <node id="9879297316" visible="true" version="1" lat="51.1002621" lon="71.4284854" />
+ <node id="9879298117" visible="true" version="1" lat="51.1003379" lon="71.4285310" />
+ <node id="9879298118" visible="true" version="1" lat="51.1004313" lon="71.4286138" />
+ <node id="9879298121" visible="true" version="1" lat="51.0995244" lon="71.4282893" />
+ <node id="9879298122" visible="true" version="2" lat="51.0996852" lon="71.4282507" />
+ <node id="9879298123" visible="true" version="2" lat="51.0997420" lon="71.4282158" />
+ <node id="9879298124" visible="true" version="2" lat="51.0998254" lon="71.4281259" />
+ <node id="9879298125" visible="true" version="2" lat="51.0999071" lon="71.4279556" />
+ <node id="9879298126" visible="true" version="3" lat="51.1000300" lon="71.4275915" />
+ <node id="9879298131" visible="true" version="4" lat="51.1001853" lon="71.4266017" />
+ <node id="9879298134" visible="true" version="3" lat="51.1000541" lon="71.4274640" />
+ <node id="9879298138" visible="true" version="3" lat="51.1001986" lon="71.4265204" />
+ <node id="9879298144" visible="true" version="2" lat="51.0990150" lon="71.4341129" />
+ <node id="9879298148" visible="true" version="1" lat="51.0998012" lon="71.4285699" />
+ <node id="9879298149" visible="true" version="2" lat="51.0998263" lon="71.4284014" />
+ <node id="9879298150" visible="true" version="3" lat="51.1001778" lon="71.4266514" />
+ <node id="9879298151" visible="true" version="4" lat="51.1004628" lon="71.4246815" />
+ <node id="9879298160" visible="true" version="3" lat="51.0979178" lon="71.4313887" />
+ <node id="9879298163" visible="true" version="2" lat="51.0958251" lon="71.4306444" />
+ <node id="9879298168" visible="true" version="2" lat="51.0960972" lon="71.4320143" />
+ <node id="9879298192" visible="true" version="2" lat="51.0966910" lon="71.4354263" />
+ <node id="9879298208" visible="true" version="6" lat="51.0901505" lon="71.4322414" />
+ <node id="9879298258" visible="true" version="1" lat="51.0901649" lon="71.4310095" />
+ <node id="9879298260" visible="true" version="5" lat="51.0904673" lon="71.4287618">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:island" v="no" />
+  <tag k="crossing:signals" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="9879298279" visible="true" version="1" lat="51.0904276" lon="71.4287484" />
+ <node id="9879298283" visible="true" version="6" lat="51.0900108" lon="71.4343869">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="9879298286" visible="true" version="11" lat="51.0908017" lon="71.4288274">
+  <tag k="button_operated" v="no" />
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:island" v="no" />
+  <tag k="highway" v="crossing" />
+  <tag k="kerb" v="lowered" />
+  <tag k="traffic_signals:sound" v="no" />
+  <tag k="traffic_signals:vibration" v="no" />
+ </node>
+ <node id="9879298290" visible="true" version="3" lat="51.0933033" lon="71.4231445" />
+ <node id="9879298291" visible="true" version="2" lat="51.0923377" lon="71.4231985" />
+ <node id="9879298297" visible="true" version="3" lat="51.0935343" lon="71.4215183" />
+ <node id="9879298304" visible="true" version="3" lat="51.0937466" lon="71.4201234" />
+ <node id="9879394276" visible="true" version="4" lat="51.0909264" lon="71.4272676" />
+ <node id="9879394277" visible="true" version="4" lat="51.0910293" lon="71.4272625">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="9911141309" visible="true" version="1" lat="51.0909652" lon="71.4259349" />
+ <node id="9911141310" visible="true" version="1" lat="51.0943692" lon="71.4345010" />
+ <node id="9911141316" visible="true" version="1" lat="51.0948647" lon="71.4309844" />
+ <node id="9911733678" visible="true" version="1" lat="51.0901586" lon="71.4224078" />
+ <node id="9911733687" visible="true" version="1" lat="51.0939099" lon="71.4265639" />
+ <node id="9911733688" visible="true" version="1" lat="51.0938981" lon="71.4266920" />
+ <node id="9911733689" visible="true" version="1" lat="51.0939066" lon="71.4267645" />
+ <node id="9911748219" visible="true" version="2" lat="51.0927050" lon="71.4278623" />
+ <node id="9965474790" visible="true" version="1" lat="51.0984840" lon="71.4212051" />
+ <node id="9965474791" visible="true" version="1" lat="51.0984542" lon="71.4214162" />
+ <node id="10301745235" visible="true" version="2" lat="51.0937837" lon="71.4198658">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10301745275" visible="true" version="3" lat="51.0877804" lon="71.4201032">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10301745282" visible="true" version="2" lat="51.0876183" lon="71.4215435" />
+ <node id="10301763165" visible="true" version="1" lat="51.0929088" lon="71.4193972" />
+ <node id="10301773740" visible="true" version="1" lat="51.0936999" lon="71.4213269">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10301778711" visible="true" version="2" lat="51.0904486" lon="71.4205340">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10301778712" visible="true" version="3" lat="51.0904800" lon="71.4207110">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10301778721" visible="true" version="2" lat="51.0899913" lon="71.4209064" />
+ <node id="10308239173" visible="true" version="1" lat="51.0950677" lon="71.4271209" />
+ <node id="10675595955" visible="true" version="2" lat="51.0997088" lon="71.4287543">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10675595957" visible="true" version="1" lat="51.1000658" lon="71.4283217" />
+ <node id="10675595959" visible="true" version="2" lat="51.0999983" lon="71.4288739">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10675595962" visible="true" version="5" lat="51.0997960" lon="71.4281663">
+  <tag k="crossing" v="marked" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10857736002" visible="true" version="2" lat="51.0954869" lon="71.4361501" />
+ <node id="10904504244" visible="true" version="1" lat="51.0995769" lon="71.4319913" />
+ <node id="10941939057" visible="true" version="2" lat="51.0939247" lon="71.4195609">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10941939058" visible="true" version="3" lat="51.0938974" lon="71.4197486">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10941939077" visible="true" version="2" lat="51.0966855" lon="71.4207773">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10941939080" visible="true" version="1" lat="51.0967724" lon="71.4208048" />
+ <node id="10943834202" visible="true" version="2" lat="51.0952583" lon="71.4264029">
+  <tag k="crossing" v="uncontrolled" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10943846406" visible="true" version="1" lat="51.0945945" lon="71.4302308" />
+ <node id="10943846412" visible="true" version="2" lat="51.0939320" lon="71.4358237">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10943846415" visible="true" version="3" lat="51.0943000" lon="71.4359945">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10943846416" visible="true" version="3" lat="51.0941704" lon="71.4359399">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10943846419" visible="true" version="3" lat="51.0945320" lon="71.4360316">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10943846443" visible="true" version="2" lat="51.0949992" lon="71.4331290" />
+ <node id="10943846446" visible="true" version="5" lat="51.0950662" lon="71.4306226">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:signals" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10943846447" visible="true" version="6" lat="51.0949272" lon="71.4305606">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="crossing:signals" v="yes" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="10960987651" visible="true" version="2" lat="51.0948230" lon="71.4288475" />
+ <node id="10960987652" visible="true" version="2" lat="51.0949672" lon="71.4276959" />
+ <node id="10960987653" visible="true" version="2" lat="51.0948518" lon="71.4273679" />
+ <node id="10960987654" visible="true" version="2" lat="51.0949703" lon="71.4278315" />
+ <node id="10960987655" visible="true" version="2" lat="51.0949453" lon="71.4276028" />
+ <node id="10973384709" visible="true" version="1" lat="51.0951185" lon="71.4293734" />
+ <node id="10973384716" visible="true" version="1" lat="51.0952323" lon="71.4294613" />
+ <node id="10973384727" visible="true" version="2" lat="51.0964651" lon="71.4330575" />
+ <node id="10973384728" visible="true" version="2" lat="51.0974445" lon="71.4343202" />
+ <node id="10973384734" visible="true" version="2" lat="51.0996722" lon="71.4300837" />
+ <node id="11058122680" visible="true" version="2" lat="51.1005174" lon="71.4326076" />
+ <node id="11103570731" visible="true" version="1" lat="51.0935595" lon="71.4225882" />
+ <node id="11103570732" visible="true" version="1" lat="51.0935170" lon="71.4225746" />
+ <node id="11103570733" visible="true" version="1" lat="51.0933919" lon="71.4225208" />
+ <node id="11176121717" visible="true" version="3" lat="51.0926744" lon="71.4295012" />
+ <node id="11176121722" visible="true" version="3" lat="51.0918768" lon="71.4292096" />
+ <node id="11185089640" visible="true" version="1" lat="51.0996269" lon="71.4304105" />
+ <node id="11185089644" visible="true" version="2" lat="51.1009033" lon="71.4324571" />
+ <node id="11783576053" visible="true" version="1" lat="51.0999184" lon="71.4282737">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="11910508819" visible="true" version="2" lat="51.0905080" lon="71.4311474">
+  <tag k="access" v="no" />
+  <tag k="barrier" v="gate" />
+ </node>
+ <node id="11910508820" visible="true" version="1" lat="51.0904834" lon="71.4311386">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12165892803" visible="true" version="2" lat="51.0936597" lon="71.4298662" />
+ <node id="12165892805" visible="true" version="2" lat="51.0930796" lon="71.4296506" />
+ <node id="12165892816" visible="true" version="2" lat="51.0933783" lon="71.4297682" />
+ <node id="12993527436" visible="true" version="2" lat="51.0917748" lon="71.4289725" />
+ <node id="12993527452" visible="true" version="2" lat="51.0918224" lon="71.4291881">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="12993527453" visible="true" version="6" lat="51.0928454" lon="71.4295636">
+  <tag k="crossing:island" v="no" />
+  <tag k="crossing:markings" v="yes" />
+  <tag k="crossing:signals" v="no" />
+  <tag k="highway" v="crossing" />
+  <tag k="kerb" v="lowered" />
+ </node>
+ <node id="12993527455" visible="true" version="2" lat="51.0938166" lon="71.4292457" />
+ <node id="12993527456" visible="true" version="2" lat="51.0938865" lon="71.4293128" />
+ <node id="12998607324" visible="true" version="1" lat="51.0894424" lon="71.4221780" />
+ <node id="12998607330" visible="true" version="2" lat="51.0905130" lon="71.4225622" />
+ <node id="12998607333" visible="true" version="2" lat="51.0903537" lon="71.4224920" />
+ <node id="12998607338" visible="true" version="2" lat="51.0909613" lon="71.4226926">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13052018396" visible="true" version="2" lat="51.0884706" lon="71.4205501" />
+ <node id="13063579819" visible="true" version="1" lat="51.0880915" lon="71.4203072" />
+ <node id="13063579820" visible="true" version="1" lat="51.0882408" lon="71.4204178" />
+ <node id="13063579821" visible="true" version="2" lat="51.0879609" lon="71.4203606" />
+ <node id="13063579822" visible="true" version="2" lat="51.0881939" lon="71.4205415" />
+ <node id="13063579823" visible="true" version="2" lat="51.0884969" lon="71.4207246" />
+ <node id="13063579824" visible="true" version="2" lat="51.0887649" lon="71.4208528" />
+ <node id="13063615742" visible="true" version="1" lat="51.0888559" lon="71.4207181" />
+ <node id="13063615743" visible="true" version="1" lat="51.0892580" lon="71.4208116" />
+ <node id="13063615744" visible="true" version="1" lat="51.0894081" lon="71.4208151" />
+ <node id="13063615745" visible="true" version="1" lat="51.0897261" lon="71.4207912" />
+ <node id="13063615746" visible="true" version="1" lat="51.0899892" lon="71.4207244" />
+ <node id="13063615747" visible="true" version="2" lat="51.0890192" lon="71.4209240" />
+ <node id="13063615748" visible="true" version="2" lat="51.0892770" lon="71.4209672" />
+ <node id="13063615749" visible="true" version="2" lat="51.0895845" lon="71.4209705" />
+ <node id="13063615750" visible="true" version="2" lat="51.0898749" lon="71.4209308" />
+ <node id="13063615751" visible="true" version="1" lat="51.0906554" lon="71.4204055" />
+ <node id="13063615752" visible="true" version="1" lat="51.0908382" lon="71.4202849" />
+ <node id="13063615753" visible="true" version="1" lat="51.0910191" lon="71.4203685" />
+ <node id="13063615754" visible="true" version="1" lat="51.0911665" lon="71.4202748" />
+ <node id="13063615755" visible="true" version="1" lat="51.0912974" lon="71.4201938" />
+ <node id="13063615756" visible="true" version="1" lat="51.0914319" lon="71.4201139" />
+ <node id="13063615757" visible="true" version="1" lat="51.0915741" lon="71.4200386" />
+ <node id="13063615758" visible="true" version="1" lat="51.0918383" lon="71.4199067" />
+ <node id="13063615759" visible="true" version="1" lat="51.0919927" lon="71.4198363" />
+ <node id="13063615760" visible="true" version="1" lat="51.0922280" lon="71.4197342" />
+ <node id="13063615761" visible="true" version="1" lat="51.0924789" lon="71.4196550" />
+ <node id="13063615762" visible="true" version="1" lat="51.0927985" lon="71.4195950" />
+ <node id="13063615763" visible="true" version="1" lat="51.0930985" lon="71.4195785" />
+ <node id="13063615764" visible="true" version="1" lat="51.0933543" lon="71.4195876" />
+ <node id="13063615765" visible="true" version="1" lat="51.0934535" lon="71.4196042" />
+ <node id="13063615766" visible="true" version="1" lat="51.0936024" lon="71.4194572" />
+ <node id="13063615767" visible="true" version="1" lat="51.0933674" lon="71.4194079" />
+ <node id="13063615768" visible="true" version="1" lat="51.0932443" lon="71.4193896" />
+ <node id="13063615769" visible="true" version="1" lat="51.0930009" lon="71.4193904" />
+ <node id="13063615770" visible="true" version="1" lat="51.0926778" lon="71.4194226" />
+ <node id="13063615771" visible="true" version="1" lat="51.0924053" lon="71.4194811" />
+ <node id="13063615772" visible="true" version="1" lat="51.0921381" lon="71.4195634" />
+ <node id="13063615773" visible="true" version="1" lat="51.0917678" lon="71.4197330" />
+ <node id="13107621634" visible="true" version="2" lat="51.0968586" lon="71.4354572" />
+ <node id="13107621639" visible="true" version="2" lat="51.0973808" lon="71.4344395" />
+ <node id="13158419584" visible="true" version="1" lat="51.0897096" lon="71.4222606" />
+ <node id="13351437180" visible="true" version="2" lat="51.0968368" lon="71.4348046" />
+ <node id="13351437181" visible="true" version="2" lat="51.0967307" lon="71.4348087" />
+ <node id="13351437182" visible="true" version="1" lat="51.0963021" lon="71.4341864" />
+ <node id="13351437183" visible="true" version="1" lat="51.0963181" lon="71.4343017" />
+ <node id="13351437184" visible="true" version="2" lat="51.0977283" lon="71.4326005" />
+ <node id="13351437185" visible="true" version="2" lat="51.0977886" lon="71.4327079" />
+ <node id="13355272896" visible="true" version="2" lat="51.0869714" lon="71.4237871">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13355272897" visible="true" version="2" lat="51.0869463" lon="71.4239845">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13355272899" visible="true" version="2" lat="51.0865651" lon="71.4236365">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13355272900" visible="true" version="2" lat="51.0865347" lon="71.4238376">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13355349233" visible="true" version="2" lat="51.0929951" lon="71.4296211" />
+ <node id="13355349235" visible="true" version="2" lat="51.0906018" lon="71.4289675">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13355349239" visible="true" version="2" lat="51.0906563" lon="71.4285843">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13355349242" visible="true" version="2" lat="51.0908781" lon="71.4288583" />
+ <node id="13355555473" visible="true" version="2" lat="51.0998502" lon="71.4287252">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13389139802" visible="true" version="1" lat="51.0836173" lon="71.4225641">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139823" visible="true" version="1" lat="51.0870413" lon="71.4238112">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139824" visible="true" version="1" lat="51.0864726" lon="71.4238138">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139825" visible="true" version="2" lat="51.0908687" lon="71.4253874">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139826" visible="true" version="3" lat="51.0911654" lon="71.4250164">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="13389139828" visible="true" version="1" lat="51.0955084" lon="71.4265871">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139829" visible="true" version="1" lat="51.0955459" lon="71.4272472">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139830" visible="true" version="1" lat="51.0956899" lon="71.4269172">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139831" visible="true" version="1" lat="51.0952537" lon="71.4269539">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139838" visible="true" version="1" lat="51.0999282" lon="71.4282133">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="backward" />
+ </node>
+ <node id="13389139839" visible="true" version="1" lat="51.1000790" lon="71.4284877">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389139840" visible="true" version="1" lat="51.0998456" lon="71.4287620">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="13389139841" visible="true" version="1" lat="51.0997279" lon="71.4285429">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140125" visible="true" version="1" lat="51.0969602" lon="71.4172358">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140127" visible="true" version="1" lat="51.0964006" lon="71.4201815">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140128" visible="true" version="1" lat="51.0961255" lon="71.4205545">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140129" visible="true" version="1" lat="51.0964156" lon="71.4209493">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140130" visible="true" version="1" lat="51.0968035" lon="71.4206026">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140131" visible="true" version="1" lat="51.0950597" lon="71.4306679">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140132" visible="true" version="2" lat="51.0952333" lon="71.4304244">
+  <tag k="highway" v="crossing" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="backward" />
+ </node>
+ <node id="13389140133" visible="true" version="4" lat="51.0948051" lon="71.4303058">
+  <tag k="highway" v="crossing" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="forward" />
+ </node>
+ <node id="13389140134" visible="true" version="1" lat="51.0950098" lon="71.4299949">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13389140135" visible="true" version="1" lat="51.0941797" lon="71.4358723">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13411167313" visible="true" version="1" lat="51.0944560" lon="71.4348996" />
+ <node id="13411167316" visible="true" version="1" lat="51.0946138" lon="71.4337598" />
+ <node id="13411167317" visible="true" version="1" lat="51.0948257" lon="71.4312615" />
+ <node id="13411167320" visible="true" version="1" lat="51.0946607" lon="71.4324320" />
+ <node id="13411167419" visible="true" version="1" lat="51.0877022" lon="71.4242443" />
+ <node id="13411167422" visible="true" version="1" lat="51.0885894" lon="71.4245627" />
+ <node id="13411167423" visible="true" version="1" lat="51.0902172" lon="71.4249439" />
+ <node id="13411167426" visible="true" version="1" lat="51.0893298" lon="71.4246239" />
+ <node id="13411167427" visible="true" version="1" lat="51.0920162" lon="71.4257922" />
+ <node id="13411167430" visible="true" version="1" lat="51.0929271" lon="71.4261190" />
+ <node id="13411167431" visible="true" version="1" lat="51.0939057" lon="71.4262740" />
+ <node id="13411167434" visible="true" version="1" lat="51.0929623" lon="71.4259338" />
+ <node id="13618318737" visible="true" version="3" lat="51.0950807" lon="71.4332390" />
+ <node id="13896300704" visible="true" version="2" lat="51.0948526" lon="71.4362435" />
+ <node id="13896300710" visible="true" version="1" lat="51.0899244" lon="71.4347080">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13896300735" visible="true" version="1" lat="51.0905425" lon="71.4293846" />
+ <node id="13896300738" visible="true" version="1" lat="51.0904043" lon="71.4303561" />
+ <node id="13923199048" visible="true" version="2" lat="51.0983628" lon="71.4211633">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13923199049" visible="true" version="2" lat="51.0983328" lon="71.4213702">
+  <tag k="crossing" v="traffic_signals" />
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="13923199050" visible="true" version="1" lat="51.0984703" lon="71.4214221" />
+ <node id="13923199051" visible="true" version="2" lat="51.0988461" lon="71.4213367" />
+ <node id="13923199052" visible="true" version="2" lat="51.0987481" lon="71.4213659" />
+ <node id="13923199053" visible="true" version="2" lat="51.0985085" lon="71.4212962" />
+ <node id="13923199054" visible="true" version="2" lat="51.0984488" lon="71.4213155" />
+ <node id="13923199055" visible="true" version="1" lat="51.0984318" lon="71.4214081" />
+ <node id="13923199056" visible="true" version="1" lat="51.0982253" lon="71.4213331" />
+ <node id="13923199059" visible="true" version="1" lat="51.0982911" lon="71.4211352" />
+ <node id="13923199061" visible="true" version="2" lat="51.0964589" lon="71.4206870" />
+ <node id="13923199062" visible="true" version="2" lat="51.0963363" lon="71.4206381" />
+ <node id="13959947910" visible="true" version="1" lat="51.0913411" lon="71.4253474">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+ </node>
+ <node id="13959947911" visible="true" version="1" lat="51.0910525" lon="71.4257966">
+  <tag k="highway" v="traffic_signals" />
+  <tag k="traffic_signals" v="signal" />
+  <tag k="traffic_signals:direction" v="backward" />
+ </node>
+ <node id="14166781902" visible="true" version="1" lat="51.0989473" lon="71.4340909" />
+ <node id="14385799005" visible="true" version="1" lat="51.1003753" lon="71.4253183" />
+ <node id="14420822333" visible="true" version="1" lat="51.0977580" lon="71.4330701" />
+ <node id="14420822341" visible="true" version="1" lat="51.0991737" lon="71.4335779" />
+ <node id="14422860205" visible="true" version="2" lat="51.1008103" lon="71.4338847" />
+ <node id="14442574695" visible="true" version="2" lat="51.0926197" lon="71.4352459">
+  <tag k="access" v="no" />
+  <tag k="barrier" v="gate" />
+ </node>
+ <node id="14442574697" visible="true" version="1" lat="51.0928680" lon="71.4347618" />
+ <node id="14442942524" visible="true" version="1" lat="51.0935009" lon="71.4300201">
+  <tag k="access" v="private" />
+  <tag k="barrier" v="lift_gate" />
+ </node>
+ <node id="14442942525" visible="true" version="1" lat="51.0934067" lon="71.4301463">
+  <tag k="access" v="private" />
+  <tag k="barrier" v="lift_gate" />
+ </node>
+ <node id="14442942526" visible="true" version="1" lat="51.0933653" lon="71.4304252" />
+ <node id="14442942527" visible="true" version="1" lat="51.0934076" lon="71.4301415" />
+ <node id="14442942528" visible="true" version="1" lat="51.0934300" lon="71.4299994" />
+ <node id="14442942529" visible="true" version="2" lat="51.0934640" lon="71.4297972" />
+ <node id="14442942530" visible="true" version="1" lat="51.0934342" lon="71.4304608" />
+ <node id="14442942531" visible="true" version="1" lat="51.0904044" lon="71.4344238">
+  <tag k="access" v="no" />
+  <tag k="barrier" v="gate" />
+ </node>
+ <node id="14443183640" visible="true" version="1" lat="51.0932325" lon="71.4359127" />
+ <node id="14447020624" visible="true" version="1" lat="51.0971973" lon="71.4324805" />
+ <node id="14447020625" visible="true" version="1" lat="51.0974197" lon="71.4324966" />
+ <node id="14447522519" visible="true" version="2" lat="51.0901608" lon="71.4310078">
+  <tag k="access" v="private" />
+  <tag k="barrier" v="lift_gate" />
+ </node>
+ <node id="14460696075" visible="true" version="1" lat="51.0984691" lon="71.4212890" />
+ <node id="14460696076" visible="true" version="1" lat="51.0987883" lon="71.4213641" />
+ <node id="14464634567" visible="true" version="1" lat="51.0914606" lon="71.4230358" />
+ <node id="14464662827" visible="true" version="1" lat="51.0939412" lon="71.4297312" />
+ <node id="14464662828" visible="true" version="1" lat="51.0939000" lon="71.4296548" />
+ <node id="14464662829" visible="true" version="1" lat="51.0939075" lon="71.4293531" />
+ <node id="14464662830" visible="true" version="1" lat="51.0931259" lon="71.4234710">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14464995853" visible="true" version="1" lat="51.0910711" lon="71.4256846">
+  <tag k="highway" v="crossing" />
+ </node>
+ <node id="14465382771" visible="true" version="1" lat="51.1003624" lon="71.4254124" />
+ <node id="14465581975" visible="true" version="1" lat="51.0928086" lon="71.4279021" />
+ <node id="14465581978" visible="true" version="1" lat="51.0926269" lon="71.4278368" />
+ <node id="14472458421" visible="true" version="1" lat="51.0916728" lon="71.4199887" />
+ <node id="14472458422" visible="true" version="1" lat="51.0916335" lon="71.4198106" />
+ <node id="14472509309" visible="true" version="1" lat="51.0907836" lon="71.4226403" />
+ <node id="14472541970" visible="true" version="1" lat="51.0885608" lon="71.4280739" />
+ <way id="165815436" visible="true" version="5">
+  <nd ref="1773430502" />
+  <nd ref="1773430519" />
+  <nd ref="1773430498" />
+  <nd ref="1773430524" />
+  <nd ref="6528175181" />
+  <nd ref="6528175182" />
+  <nd ref="1773430505" />
+  <nd ref="1773430533" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="lanes" v="1" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="165815504" visible="true" version="13">
+  <nd ref="1773372179" />
+  <nd ref="1773430682" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="243133844" visible="true" version="9">
+  <nd ref="14442942531" />
+  <nd ref="2505673198" />
+  <nd ref="2505673306" />
+  <nd ref="2505673403" />
+  <nd ref="2505673544" />
+  <nd ref="5542502162" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Алмалы-218 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Алмалы-218" />
+ </way>
+ <way id="243133849" visible="true" version="7">
+  <nd ref="2505673689" />
+  <nd ref="2505673856" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Ақ Қайын-219 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Ак Кайын -219" />
+ </way>
+ <way id="243133857" visible="true" version="11">
+  <nd ref="11910508819" />
+  <nd ref="2505673403" />
+  <nd ref="2505673689" />
+  <nd ref="2505673937" />
+  <nd ref="2505674037" />
+  <nd ref="2505674093" />
+  <nd ref="2505674133" />
+  <nd ref="2505674163" />
+  <nd ref="2505674176" />
+  <nd ref="2505674186" />
+  <nd ref="2505674184" />
+  <nd ref="14442574697" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Жасыл Саябақ-223 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Жасыл Саябак-223" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="243133859" visible="true" version="8">
+  <nd ref="2505674093" />
+  <nd ref="7518531712" />
+  <nd ref="2505674130" />
+  <nd ref="2505674202" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Шетенді-221 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Шетенди-221" />
+ </way>
+ <way id="243133862" visible="true" version="8">
+  <nd ref="2505673937" />
+  <nd ref="7518531714" />
+  <nd ref="2505673995" />
+  <nd ref="2505674051" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="220-шы тұйық көше" />
+  <tag k="name:ru" v="220-й переулок" />
+ </way>
+ <way id="243133864" visible="true" version="9">
+  <nd ref="2505674270" />
+  <nd ref="7518531725" />
+  <nd ref="2505674250" />
+  <nd ref="7518531724" />
+  <nd ref="2505674163" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+ </way>
+ <way id="243133871" visible="true" version="13">
+  <nd ref="2505673175" />
+  <nd ref="9879298258" />
+  <nd ref="14447522519" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Аққу көшесі" />
+  <tag k="name:ru" v="улица Акку" />
+ </way>
+ <way id="243215797" visible="true" version="6">
+  <nd ref="2506348929" />
+  <nd ref="2506348933" />
+  <nd ref="4958376492" />
+  <nd ref="5034867037" />
+  <nd ref="2506348937" />
+  <nd ref="5034867038" />
+  <nd ref="2506348939" />
+  <nd ref="2506348941" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="lanes" v="1" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="243215798" visible="true" version="6">
+  <nd ref="2506348907" />
+  <nd ref="2506348909" />
+  <nd ref="2506348912" />
+  <nd ref="10308239173" />
+  <nd ref="2506348918" />
+  <nd ref="6512476489" />
+  <nd ref="2506348925" />
+  <nd ref="2506348923" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="lanes" v="1" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="258651139" visible="true" version="4">
+  <nd ref="2506348935" />
+  <nd ref="6512476490" />
+  <nd ref="2506348931" />
+  <nd ref="6512476491" />
+  <nd ref="10943834202" />
+  <nd ref="2506348927" />
+  <nd ref="2506348913" />
+  <nd ref="2506348910" />
+  <nd ref="2506348908" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="lanes" v="1" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="258670319" visible="true" version="22">
+  <nd ref="5281680462" />
+  <nd ref="4958314530" />
+  <nd ref="9879298192" />
+  <nd ref="8919424392" />
+  <nd ref="6003991948" />
+  <nd ref="8087530322" />
+  <nd ref="8087530317" />
+  <nd ref="7699349830" />
+  <nd ref="4958314528" />
+  <nd ref="6003994751" />
+  <nd ref="13618318737" />
+  <nd ref="10943846443" />
+  <nd ref="2639996510" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="44-ші көше" />
+  <tag k="name:ru" v="44-я улица" />
+ </way>
+ <way id="258781101" visible="true" version="6">
+  <nd ref="2641042237" />
+  <nd ref="6512848756" />
+  <nd ref="6512492095" />
+  <nd ref="2641042241" />
+  <tag k="highway" v="unclassified" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="258781114" visible="true" version="5">
+  <nd ref="2641042245" />
+  <nd ref="2641042246" />
+  <nd ref="8087932984" />
+  <nd ref="8087932987" />
+  <nd ref="2641042249" />
+  <nd ref="9911733687" />
+  <nd ref="2641042251" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="344642873" visible="true" version="19">
+  <nd ref="3513966418" />
+  <nd ref="11783576053" />
+  <nd ref="13389139838" />
+  <nd ref="9879297310" />
+  <nd ref="9879298126" />
+  <nd ref="9879298134" />
+  <nd ref="9879298150" />
+  <nd ref="9879298131" />
+  <nd ref="9879298138" />
+  <nd ref="8114261198" />
+  <nd ref="14465382771" />
+  <nd ref="14385799005" />
+  <nd ref="9879298151" />
+  <nd ref="6884054682" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Бұқар Жырау көшесі" />
+  <tag k="name:kk" v="Бұқар Жырау көшесі" />
+  <tag k="name:ru" v="улица Бухар Жырау" />
+  <tag k="oneway" v="no" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="455016593" visible="true" version="42">
+  <nd ref="5734267064" />
+  <nd ref="6528205371" />
+  <nd ref="5760645128" />
+  <nd ref="5760645125" />
+  <nd ref="10941939057" />
+  <nd ref="4527619020" />
+  <nd ref="4520064807" />
+  <nd ref="13063615766" />
+  <nd ref="4514820569" />
+  <nd ref="13063615767" />
+  <nd ref="13063615768" />
+  <nd ref="4520064805" />
+  <nd ref="13063615769" />
+  <nd ref="10301763165" />
+  <nd ref="4539404423" />
+  <nd ref="13063615770" />
+  <nd ref="4539404424" />
+  <nd ref="13063615771" />
+  <nd ref="4514820567" />
+  <nd ref="13063615772" />
+  <nd ref="4540635026" />
+  <nd ref="13063615773" />
+  <nd ref="14472458422" />
+  <nd ref="4514820565" />
+  <nd ref="4522520723" />
+  <nd ref="13063615752" />
+  <nd ref="13063615751" />
+  <nd ref="4514818706" />
+  <nd ref="10301778711" />
+  <nd ref="5000466951" />
+  <nd ref="5000466953" />
+  <nd ref="4514818708" />
+  <nd ref="4540635022" />
+  <nd ref="13063615746" />
+  <nd ref="4514818709" />
+  <nd ref="13063615745" />
+  <nd ref="4540635020" />
+  <nd ref="13063615744" />
+  <nd ref="13063615743" />
+  <nd ref="4540635018" />
+  <nd ref="4540635016" />
+  <nd ref="13063615742" />
+  <nd ref="4522520707" />
+  <nd ref="4514818710" />
+  <nd ref="13052018396" />
+  <nd ref="4520064803" />
+  <nd ref="13063579820" />
+  <nd ref="13063579819" />
+  <nd ref="4514818711" />
+  <nd ref="4540672719" />
+  <nd ref="10301745275" />
+  <tag k="access" v="yes" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Түркістан көшесі" />
+  <tag k="name:en" v="Turkistan Street" />
+  <tag k="name:kk" v="Түркістан көшесі" />
+  <tag k="name:ru" v="улица Туркестан" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="456505482" visible="true" version="9">
+  <nd ref="4527619020" />
+  <nd ref="4794856836" />
+  <nd ref="10301745235" />
+  <nd ref="9879298304" />
+  <nd ref="5880883100" />
+  <nd ref="9879298297" />
+  <nd ref="11103570733" />
+  <nd ref="9879298290" />
+  <nd ref="4527619019" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="457876885" visible="true" version="32">
+  <nd ref="10301745275" />
+  <nd ref="4540672718" />
+  <nd ref="13063579821" />
+  <nd ref="4539404441" />
+  <nd ref="13063579822" />
+  <nd ref="4539404440" />
+  <nd ref="13063579823" />
+  <nd ref="4539404439" />
+  <nd ref="13063579824" />
+  <nd ref="4540635017" />
+  <nd ref="13063615747" />
+  <nd ref="4540635019" />
+  <nd ref="13063615748" />
+  <nd ref="4540635021" />
+  <nd ref="13063615749" />
+  <nd ref="4540635023" />
+  <nd ref="13063615750" />
+  <nd ref="10301778721" />
+  <nd ref="4539404436" />
+  <nd ref="4540635025" />
+  <nd ref="5000466952" />
+  <nd ref="5000466950" />
+  <nd ref="10301778712" />
+  <nd ref="4514846286" />
+  <nd ref="13063615753" />
+  <nd ref="13063615754" />
+  <nd ref="13063615755" />
+  <nd ref="13063615756" />
+  <nd ref="13063615757" />
+  <nd ref="14472458421" />
+  <nd ref="4539404433" />
+  <nd ref="13063615758" />
+  <nd ref="13063615759" />
+  <nd ref="4539404432" />
+  <nd ref="13063615760" />
+  <nd ref="4540635027" />
+  <nd ref="13063615761" />
+  <nd ref="4539404425" />
+  <nd ref="13063615762" />
+  <nd ref="4539404421" />
+  <nd ref="13063615763" />
+  <nd ref="4539404431" />
+  <nd ref="13063615764" />
+  <nd ref="13063615765" />
+  <nd ref="4539404430" />
+  <nd ref="4539404429" />
+  <nd ref="4794856836" />
+  <nd ref="10941939058" />
+  <nd ref="7695089385" />
+  <tag k="access" v="yes" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Түркістан көшесі" />
+  <tag k="name:en" v="Turkistan Street" />
+  <tag k="name:kk" v="Түркістан көшесі" />
+  <tag k="name:ru" v="улица Туркестан" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="459276271" visible="true" version="15">
+  <nd ref="4514847890" />
+  <nd ref="12998607338" />
+  <nd ref="6512858537" />
+  <nd ref="4514846287" />
+  <nd ref="5151323725" />
+  <nd ref="9879298291" />
+  <nd ref="14464662830" />
+  <nd ref="4527619019" />
+  <tag k="access" v="yes" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="500122469" visible="true" version="19">
+  <nd ref="8080506089" />
+  <nd ref="14420822341" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Бұқар Жырау көшесі" />
+  <tag k="name:kk" v="Бұқар Жырау көшесі" />
+  <tag k="name:ru" v="улица Бухар Жырау" />
+  <tag k="oneway" v="no" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="501197212" visible="true" version="8">
+  <nd ref="1773372182" />
+  <nd ref="1773372178" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="501197214" visible="true" version="9">
+  <nd ref="1773430682" />
+  <nd ref="1773372182" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="501197216" visible="true" version="9">
+  <nd ref="1773372178" />
+  <nd ref="1773372179" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="501197217" visible="true" version="25">
+  <nd ref="6528219686" />
+  <nd ref="2506348908" />
+  <nd ref="2641042252" />
+  <nd ref="13411167431" />
+  <nd ref="13411167434" />
+  <nd ref="2641042247" />
+  <nd ref="6528231846" />
+  <nd ref="13959947910" />
+  <nd ref="6528202278" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="506036358" visible="true" version="6">
+  <nd ref="4958326764" />
+  <nd ref="7155996905" />
+  <nd ref="7699052187" />
+  <nd ref="7699045082" />
+  <nd ref="4958326763" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="521162951" visible="true" version="16">
+  <nd ref="6528175173" />
+  <nd ref="1773430533" />
+  <nd ref="2639834716" />
+  <nd ref="13389140129" />
+  <nd ref="6528205365" />
+  <nd ref="13923199061" />
+  <nd ref="4794856843" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="522977372" visible="true" version="18">
+  <nd ref="6528221685" />
+  <nd ref="2506348941" />
+  <nd ref="7800221020" />
+  <nd ref="2671190791" />
+  <nd ref="9879297309" />
+  <nd ref="13389139841" />
+  <nd ref="6557264913" />
+  <nd ref="9879298148" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="546538327" visible="true" version="6">
+  <nd ref="5281680462" />
+  <nd ref="13107621634" />
+  <nd ref="5542345042" />
+  <nd ref="13107621639" />
+  <nd ref="10973384728" />
+  <nd ref="5281680463" />
+  <nd ref="8087530295" />
+  <nd ref="5542345041" />
+  <nd ref="5281680464" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="578443234" visible="true" version="7">
+  <nd ref="2505673306" />
+  <nd ref="5542502148" />
+  <nd ref="5542502147" />
+  <nd ref="5542502146" />
+  <nd ref="5542502145" />
+  <nd ref="5542502144" />
+  <nd ref="5542502143" />
+  <nd ref="5542502142" />
+  <nd ref="5542502141" />
+  <nd ref="5542502140" />
+  <nd ref="5542502139" />
+  <nd ref="7518531711" />
+  <nd ref="5542502138" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Қарағай-224 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Карагай-224" />
+ </way>
+ <way id="578443237" visible="true" version="5">
+  <nd ref="2505673198" />
+  <nd ref="5542502138" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Қарағай-225 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Карагай-225" />
+ </way>
+ <way id="578443240" visible="true" version="7">
+  <nd ref="5542502162" />
+  <nd ref="5700289578" />
+  <nd ref="5700289579" />
+  <nd ref="2505673638" />
+  <nd ref="2505673856" />
+  <nd ref="2505674051" />
+  <nd ref="2505674202" />
+  <nd ref="2505674270" />
+  <nd ref="2505674296" />
+  <nd ref="7518531713" />
+  <nd ref="2505674298" />
+  <nd ref="2505674297" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Алмалы-217 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Алмалы-217" />
+ </way>
+ <way id="607960207" visible="true" version="10">
+  <nd ref="5760644804" />
+  <nd ref="10301745282" />
+  <nd ref="5791944334" />
+  <nd ref="5791944340" />
+  <nd ref="12998607324" />
+  <nd ref="5791944339" />
+  <nd ref="13158419584" />
+  <nd ref="9911733678" />
+  <nd ref="12998607333" />
+  <nd ref="12998607330" />
+  <nd ref="5791944345" />
+  <nd ref="14472509309" />
+  <nd ref="4514847890" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="693704749" visible="true" version="8">
+  <nd ref="6512858530" />
+  <nd ref="6512858512" />
+  <nd ref="6512858531" />
+  <nd ref="7701510855" />
+  <nd ref="7701510854" />
+  <nd ref="14465581978" />
+  <nd ref="9911748219" />
+  <nd ref="14465581975" />
+  <nd ref="4958326763" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="693704752" visible="true" version="25">
+  <nd ref="3311899153" />
+  <nd ref="3311899154" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="sidewalk:both" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="693711294" visible="true" version="5">
+  <nd ref="6512924213" />
+  <nd ref="6512924214" />
+  <nd ref="6512924215" />
+  <nd ref="6512924216" />
+  <nd ref="6512924217" />
+  <nd ref="6528212461" />
+  <nd ref="6512924218" />
+  <nd ref="9911141309" />
+  <nd ref="6512924219" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="694993083" visible="true" version="3">
+  <nd ref="6528231831" />
+  <nd ref="6528231832" />
+  <nd ref="6528231833" />
+  <nd ref="6528231834" />
+  <nd ref="6528231835" />
+  <nd ref="6528231836" />
+  <nd ref="6528231837" />
+  <nd ref="6528231845" />
+  <nd ref="6528231838" />
+  <nd ref="6528231839" />
+  <nd ref="6528231840" />
+  <nd ref="6528231841" />
+  <nd ref="6528231842" />
+  <nd ref="6528231843" />
+  <nd ref="2641042240" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="694993084" visible="true" version="5">
+  <nd ref="6528231846" />
+  <nd ref="6528231847" />
+  <nd ref="6528231848" />
+  <nd ref="2641042244" />
+  <nd ref="6528231849" />
+  <nd ref="6528231854" />
+  <nd ref="6528275715" />
+  <nd ref="6528231850" />
+  <nd ref="6528231851" />
+  <nd ref="6528231852" />
+  <nd ref="6528231831" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="696345555" visible="true" version="11">
+  <nd ref="4794856843" />
+  <nd ref="6528205366" />
+  <nd ref="5078375616" />
+  <nd ref="13389140125" />
+  <nd ref="6528258798" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="696346917" visible="true" version="12">
+  <nd ref="5070894909" />
+  <nd ref="4794856851" />
+  <nd ref="6528238490" />
+  <nd ref="4958376447" />
+  <nd ref="5306183815" />
+  <nd ref="13923199051" />
+  <nd ref="9965474790" />
+  <nd ref="13923199048" />
+  <nd ref="13923199059" />
+  <nd ref="6878864227" />
+  <nd ref="6878864229" />
+  <nd ref="13389140130" />
+  <nd ref="6528279412" />
+  <nd ref="4794856843" />
+  <nd ref="5734267064" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Түркістан көшесі" />
+  <tag k="name:en" v="Turkistan Street" />
+  <tag k="name:kk" v="Түркістан көшесі" />
+  <tag k="name:ru" v="улица Туркестан" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="734375698" visible="true" version="13">
+  <nd ref="6528258801" />
+  <nd ref="13389140127" />
+  <nd ref="6528205367" />
+  <nd ref="5734267064" />
+  <nd ref="13923199062" />
+  <nd ref="6528205364" />
+  <nd ref="2639834706" />
+  <nd ref="2506348935" />
+  <nd ref="13389139828" />
+  <nd ref="6528175176" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="734496251" visible="true" version="4">
+  <nd ref="6878674410" />
+  <nd ref="13896300704" />
+  <nd ref="6878674409" />
+  <nd ref="10943846419" />
+  <nd ref="6878674408" />
+  <nd ref="6878674407" />
+  <nd ref="6878674406" />
+  <nd ref="6878674405" />
+  <nd ref="6878674404" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="734496269" visible="true" version="5">
+  <nd ref="6878678601" />
+  <nd ref="6878678600" />
+  <nd ref="6878678599" />
+  <nd ref="6878678598" />
+  <nd ref="10943846412" />
+  <nd ref="6878678597" />
+  <nd ref="6878678596" />
+  <nd ref="6878678592" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="735043818" visible="true" version="13">
+  <nd ref="3513966418" />
+  <nd ref="9879298149" />
+  <nd ref="6557264914" />
+  <nd ref="9879298121" />
+  <nd ref="2639882455" />
+  <nd ref="7800168947" />
+  <nd ref="2639882436" />
+  <nd ref="1773430502" />
+  <nd ref="13389139830" />
+  <nd ref="6528221686" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="751803094" visible="true" version="4">
+  <nd ref="7028012234" />
+  <nd ref="7028012235" />
+  <nd ref="7028012236" />
+  <nd ref="7028012237" />
+  <nd ref="7028012238" />
+  <nd ref="7028012239" />
+  <nd ref="2505673145" />
+  <tag k="highway" v="tertiary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="751803097" visible="true" version="5">
+  <nd ref="2505673145" />
+  <nd ref="7028012259" />
+  <nd ref="7028012260" />
+  <nd ref="7028012261" />
+  <nd ref="7028012262" />
+  <nd ref="9879298283" />
+  <nd ref="7028012263" />
+  <nd ref="7028012250" />
+  <tag k="highway" v="tertiary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="824518222" visible="true" version="4">
+  <nd ref="10943846406" />
+  <nd ref="7699045079" />
+  <nd ref="14464662827" />
+  <nd ref="7699045080" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="824518223" visible="true" version="3">
+  <nd ref="7699045080" />
+  <nd ref="14464662828" />
+  <nd ref="7699045081" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="824518225" visible="true" version="5">
+  <nd ref="7699045081" />
+  <nd ref="14464662829" />
+  <nd ref="12993527456" />
+  <nd ref="12993527455" />
+  <nd ref="7699045084" />
+  <nd ref="4958326763" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="824542037" visible="true" version="16">
+  <nd ref="6878674402" />
+  <nd ref="7699349822" />
+  <nd ref="10857736002" />
+  <nd ref="8087530317" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="824782225" visible="true" version="6">
+  <nd ref="7701510853" />
+  <nd ref="12993527436" />
+  <nd ref="7701510854" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="841517769" visible="true" version="4">
+  <nd ref="7851496894" />
+  <nd ref="14422860205" />
+  <nd ref="7851472464" />
+  <nd ref="8091813360" />
+  <nd ref="6041187375" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="841517770" visible="true" version="3">
+  <nd ref="6041187375" />
+  <nd ref="4912601628" />
+  <nd ref="11058122680" />
+  <nd ref="6041187376" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659676" visible="true" version="4">
+  <nd ref="8087530293" />
+  <nd ref="8087530310" />
+  <nd ref="8087530306" />
+  <nd ref="8087530299" />
+  <nd ref="10973384727" />
+  <nd ref="8087530294" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659677" visible="true" version="5">
+  <nd ref="8087530296" />
+  <nd ref="8087530316" />
+  <nd ref="8087530313" />
+  <nd ref="4958326771" />
+  <nd ref="8087530304" />
+  <nd ref="9879298168" />
+  <nd ref="4958326775" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659678" visible="true" version="3">
+  <nd ref="8087530297" />
+  <nd ref="8087530302" />
+  <nd ref="8087530303" />
+  <nd ref="8087530307" />
+  <nd ref="8087530298" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659679" visible="true" version="3">
+  <nd ref="8087530299" />
+  <nd ref="8087530303" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659680" visible="true" version="7">
+  <nd ref="8087530304" />
+  <nd ref="8087530312" />
+  <nd ref="8087530306" />
+  <nd ref="8087530308" />
+  <nd ref="14447020624" />
+  <nd ref="8087530307" />
+  <nd ref="14447020625" />
+  <nd ref="13351437184" />
+  <nd ref="8087530305" />
+  <nd ref="13351437185" />
+  <nd ref="14420822333" />
+  <nd ref="5281680464" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659684" visible="true" version="3">
+  <nd ref="8087530296" />
+  <nd ref="8087530317" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659685" visible="true" version="4">
+  <nd ref="8087530297" />
+  <nd ref="8087530318" />
+  <nd ref="13351437180" />
+  <nd ref="8087530319" />
+  <nd ref="13351437181" />
+  <nd ref="8087530321" />
+  <nd ref="13351437183" />
+  <nd ref="8087530320" />
+  <nd ref="13351437182" />
+  <nd ref="8087530294" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="867659686" visible="true" version="3">
+  <nd ref="8087530321" />
+  <nd ref="8087530322" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="914979611" visible="true" version="26">
+  <nd ref="9879298286" />
+  <nd ref="13355349242" />
+  <nd ref="7701510853" />
+  <nd ref="12993527452" />
+  <nd ref="11176121722" />
+  <nd ref="11176121717" />
+  <nd ref="12993527453" />
+  <nd ref="13355349233" />
+  <nd ref="12165892805" />
+  <nd ref="12165892816" />
+  <nd ref="14442942529" />
+  <nd ref="5542502161" />
+  <nd ref="12165892803" />
+  <nd ref="10943846406" />
+  <nd ref="6544711089" />
+  <nd ref="13389140133" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:en" v="Alikhan Bokeikhan Street" />
+  <tag k="name:kk" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:ru" v="улица Алихана Бокейхана" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="968660861" visible="true" version="4">
+  <nd ref="8961904170" />
+  <nd ref="8961904171" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="covered" v="yes" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1077477585" visible="true" version="5">
+  <nd ref="9879297300" />
+  <nd ref="9879297299" />
+  <nd ref="9879297298" />
+  <nd ref="9879297297" />
+  <nd ref="10675595959" />
+  <nd ref="9879297296" />
+  <nd ref="9879297295" />
+  <nd ref="9879297294" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1077477586" visible="true" version="5">
+  <nd ref="9879297309" />
+  <nd ref="9879297308" />
+  <nd ref="9879297307" />
+  <nd ref="9879297306" />
+  <nd ref="9879297305" />
+  <nd ref="10675595955" />
+  <nd ref="9879297304" />
+  <nd ref="9879297303" />
+  <nd ref="9879297302" />
+  <nd ref="9879297301" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1077477587" visible="true" version="4">
+  <nd ref="9879298118" />
+  <nd ref="9879298117" />
+  <nd ref="9879297316" />
+  <nd ref="9879297315" />
+  <nd ref="9879297314" />
+  <nd ref="10675595957" />
+  <nd ref="9879297313" />
+  <nd ref="9879297312" />
+  <nd ref="9879297311" />
+  <nd ref="9879297310" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1077477588" visible="true" version="6">
+  <nd ref="9879298126" />
+  <nd ref="9879298125" />
+  <nd ref="9879298124" />
+  <nd ref="10675595962" />
+  <nd ref="9879298123" />
+  <nd ref="9879298122" />
+  <nd ref="9879298121" />
+  <tag k="highway" v="secondary_link" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1077503423" visible="true" version="5">
+  <nd ref="6512858531" />
+  <nd ref="9879394277" />
+  <nd ref="9879394276" />
+  <nd ref="9873821313" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1081418051" visible="true" version="3">
+  <nd ref="9911733689" />
+  <nd ref="9911733688" />
+  <nd ref="9911733687" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1087660619" visible="true" version="10">
+  <nd ref="10941939080" />
+  <nd ref="6878736232" />
+  <nd ref="4463429077" />
+  <nd ref="13923199056" />
+  <nd ref="13923199049" />
+  <nd ref="13923199055" />
+  <nd ref="9965474791" />
+  <nd ref="13923199050" />
+  <nd ref="4463429075" />
+  <nd ref="4463429074" />
+  <nd ref="6528238493" />
+  <nd ref="4463429080" />
+  <nd ref="5070894913" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="4" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Түркістан көшесі" />
+  <tag k="name:en" v="Turkistan Street" />
+  <tag k="name:kk" v="Түркістан көшесі" />
+  <tag k="name:ru" v="улица Туркестан" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1154972681" visible="true" version="6">
+  <nd ref="3513966417" />
+  <nd ref="6557264910" />
+  <nd ref="1773322307" />
+  <nd ref="9879297294" />
+  <nd ref="9879297289" />
+  <nd ref="1773441988" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1177593788" visible="true" version="2">
+  <nd ref="9879298144" />
+  <nd ref="8080506089" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1177858833" visible="true" version="6">
+  <nd ref="10941939077" />
+  <nd ref="10941939080" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Түркістан көшесі" />
+  <tag k="name:en" v="Turkistan Street" />
+  <tag k="name:kk" v="Түркістан көшесі" />
+  <tag k="name:ru" v="улица Туркестан" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1178061345" visible="true" version="4">
+  <nd ref="2641042249" />
+  <nd ref="9911733689" />
+  <nd ref="4958326764" />
+  <nd ref="2641042253" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1180140709" visible="true" version="4">
+  <nd ref="2641042253" />
+  <nd ref="7155996906" />
+  <nd ref="10960987653" />
+  <nd ref="10960987655" />
+  <nd ref="10960987652" />
+  <nd ref="10960987654" />
+  <nd ref="10960987651" />
+  <nd ref="7699045079" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1181717870" visible="true" version="3">
+  <nd ref="8080506088" />
+  <nd ref="5281680464" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1196658475" visible="true" version="3">
+  <nd ref="11103570733" />
+  <nd ref="11103570732" />
+  <nd ref="11103570731" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1196658476" visible="true" version="2">
+  <nd ref="5880883100" />
+  <nd ref="10301773740" />
+  <nd ref="7695060984" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1348755703" visible="true" version="4">
+  <nd ref="10904504244" />
+  <nd ref="7691265114" />
+  <nd ref="7851496896" />
+  <nd ref="6041187376" />
+  <nd ref="11185089644" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:en" v="Alikhan Bokeikhan Street" />
+  <tag k="name:kk" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:ru" v="улица Алихана Бокейхана" />
+  <tag k="sidewalk:left" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1348755712" visible="true" version="6">
+  <nd ref="6512858537" />
+  <nd ref="14464634567" />
+  <nd ref="6878736279" />
+  <nd ref="6528231831" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1425907926" visible="true" version="2">
+  <nd ref="8087530295" />
+  <nd ref="8087530297" />
+  <nd ref="8087530294" />
+  <nd ref="8087530296" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1446156777" visible="true" version="10">
+  <nd ref="5761276262" />
+  <nd ref="6552674868" />
+  <nd ref="2641042221" />
+  <nd ref="2641042226" />
+  <nd ref="9432370400" />
+  <nd ref="13389139824" />
+  <nd ref="13355272900" />
+  <nd ref="9873827868" />
+  <nd ref="5263379738" />
+  <nd ref="13355272897" />
+  <nd ref="9432370384" />
+  <nd ref="2641042233" />
+  <nd ref="13411167419" />
+  <nd ref="13411167422" />
+  <nd ref="2641042238" />
+  <nd ref="6512924213" />
+  <nd ref="13389139825" />
+  <nd ref="6528198379" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="6" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1446612883" visible="true" version="3">
+  <nd ref="9879298148" />
+  <nd ref="3513966417" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1446612884" visible="true" version="4">
+  <nd ref="1773441997" />
+  <nd ref="2639882468" />
+  <nd ref="9879298118" />
+  <nd ref="13389139839" />
+  <nd ref="6557264909" />
+  <nd ref="3513966418" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1446612885" visible="true" version="3">
+  <nd ref="3513966417" />
+  <nd ref="3513966418" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Бұқар Жырау көшесі" />
+  <tag k="name:kk" v="Бұқар Жырау көшесі" />
+  <tag k="name:ru" v="улица Бухар Жырау" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1456897212" visible="true" version="4">
+  <nd ref="9879298260" />
+  <nd ref="4463429100" />
+  <nd ref="9879298286" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:en" v="Alikhan Bokeikhan Street" />
+  <tag k="name:kk" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:ru" v="улица Алихана Бокейхана" />
+  <tag k="sidewalk:both" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1456897213" visible="true" version="4">
+  <nd ref="14472541970" />
+  <nd ref="5700289568" />
+  <nd ref="9879298279" />
+  <nd ref="9879298260" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:en" v="Alikhan Bokeikhan Street" />
+  <tag k="name:kk" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:ru" v="улица Алихана Бокейхана" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1483879484" visible="true" version="2">
+  <nd ref="5281680461" />
+  <nd ref="10904504244" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:en" v="Alikhan Bokeikhan Street" />
+  <tag k="name:kk" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:ru" v="улица Алихана Бокейхана" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1524615070" visible="true" version="2">
+  <nd ref="2505673145" />
+  <nd ref="2505674178" />
+  <nd ref="6878678588" />
+  <nd ref="14443183640" />
+  <nd ref="6878678587" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="6" />
+  <tag k="lanes:backward" v="3" />
+  <tag k="lanes:forward" v="3" />
+  <tag k="name" v="Жошы Хан көшесі" />
+  <tag k="name:en" v="Zhoshy Khan street" />
+  <tag k="name:ru" v="улица Жошы Хана" />
+  <tag k="old_name" v="Е-809 көшесі" />
+  <tag k="old_name:ru" v="улица Е-809" />
+ </way>
+ <way id="1524615101" visible="true" version="2">
+  <nd ref="6512924219" />
+  <nd ref="9873821313" />
+  <nd ref="13355349239" />
+  <nd ref="4463429100" />
+  <nd ref="13355349235" />
+  <nd ref="13896300735" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="unclassified" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1524615102" visible="true" version="2">
+  <nd ref="6528231831" />
+  <nd ref="13389139826" />
+  <nd ref="6528177222" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1524615104" visible="true" version="2">
+  <nd ref="13896300738" />
+  <nd ref="2505673175" />
+  <nd ref="9879298208" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="unclassified" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1524615105" visible="true" version="2">
+  <nd ref="13896300735" />
+  <nd ref="13896300738" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="unclassified" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1527868557" visible="true" version="1">
+  <nd ref="7695089385" />
+  <nd ref="13389140128" />
+  <nd ref="6528205370" />
+  <nd ref="13923199062" />
+  <nd ref="13923199061" />
+  <nd ref="10941939077" />
+  <tag k="access" v="yes" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="lanes" v="4" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Түркістан көшесі" />
+  <tag k="name:en" v="Turkistan Street" />
+  <tag k="name:kk" v="Түркістан көшесі" />
+  <tag k="name:ru" v="улица Туркестан" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1527868609" visible="true" version="3">
+  <nd ref="13923199051" />
+  <nd ref="14460696076" />
+  <nd ref="13923199052" />
+  <nd ref="13923199053" />
+  <nd ref="14460696075" />
+  <nd ref="13923199054" />
+  <nd ref="13923199055" />
+  <tag k="highway" v="tertiary_link" />
+  <tag k="maxspeed" v="1" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1531638142" visible="true" version="2">
+  <nd ref="6528198378" />
+  <nd ref="2641042240" />
+  <nd ref="13411167423" />
+  <nd ref="13411167426" />
+  <nd ref="2641042235" />
+  <nd ref="6512577284" />
+  <nd ref="13389139823" />
+  <nd ref="13355272896" />
+  <nd ref="5884050806" />
+  <nd ref="9873827869" />
+  <nd ref="13355272899" />
+  <nd ref="2641042228" />
+  <nd ref="2641042223" />
+  <nd ref="4015027244" />
+  <nd ref="13389139802" />
+  <nd ref="6552674867" />
+  <nd ref="1765279449" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1531638143" visible="true" version="3">
+  <nd ref="14464995853" />
+  <nd ref="13959947911" />
+  <nd ref="6512924219" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="unclassified" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1531638144" visible="true" version="3">
+  <nd ref="6528202279" />
+  <nd ref="2641042245" />
+  <nd ref="13411167427" />
+  <nd ref="13411167430" />
+  <nd ref="2641042251" />
+  <nd ref="2506348907" />
+  <nd ref="13389139831" />
+  <nd ref="6528219687" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="6" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1554666869" visible="true" version="2">
+  <nd ref="8080506088" />
+  <nd ref="14166781902" />
+  <nd ref="9879298144" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1557637896" visible="true" version="1">
+  <nd ref="4912601627" />
+  <nd ref="5281680461" />
+  <nd ref="11185089640" />
+  <nd ref="10973384734" />
+  <nd ref="9879297301" />
+  <nd ref="9879297300" />
+  <nd ref="13389139840" />
+  <nd ref="13355555473" />
+  <nd ref="3513966417" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Бұқар Жырау көшесі" />
+  <tag k="name:kk" v="Бұқар Жырау көшесі" />
+  <tag k="name:ru" v="улица Бухар Жырау" />
+  <tag k="oneway" v="no" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1557637897" visible="true" version="1">
+  <nd ref="7851496889" />
+  <nd ref="4912601624" />
+  <nd ref="4912601625" />
+  <nd ref="8080506089" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Бұқар Жырау көшесі" />
+  <tag k="name:kk" v="Бұқар Жырау көшесі" />
+  <tag k="name:ru" v="улица Бухар Жырау" />
+  <tag k="oneway" v="no" />
+  <tag k="sidewalk:both" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1585002702" visible="true" version="1">
+  <nd ref="14420822341" />
+  <nd ref="4912601627" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="tertiary" />
+  <tag k="name" v="Бұқар Жырау көшесі" />
+  <tag k="name:kk" v="Бұқар Жырау көшесі" />
+  <tag k="name:ru" v="улица Бухар Жырау" />
+  <tag k="oneway" v="no" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588254145" visible="true" version="2">
+  <nd ref="8961904171" />
+  <nd ref="14442942524" />
+  <nd ref="5542502161" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588254146" visible="true" version="1">
+  <nd ref="14442942527" />
+  <nd ref="14442942525" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1588254147" visible="true" version="1">
+  <nd ref="14442942525" />
+  <nd ref="14442942526" />
+  <nd ref="2505674270" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1588254148" visible="true" version="1">
+  <nd ref="14442942528" />
+  <nd ref="14442942527" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="covered" v="yes" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1588254149" visible="true" version="1">
+  <nd ref="14442942529" />
+  <nd ref="14442942528" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588254150" visible="true" version="1">
+  <nd ref="2505674270" />
+  <nd ref="14442942530" />
+  <nd ref="8961904170" />
+  <tag k="access" v="private" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Талды-222 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Талды-222" />
+  <tag k="oneway" v="yes" />
+ </way>
+ <way id="1588254151" visible="true" version="1">
+  <nd ref="2505673145" />
+  <nd ref="7028012265" />
+  <nd ref="14442942531" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Алмалы-218 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Алмалы-218" />
+ </way>
+ <way id="1588254152" visible="true" version="1">
+  <nd ref="2505673175" />
+  <nd ref="11910508820" />
+  <nd ref="11910508819" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Жасыл Саябақ-223 тұйық көшесі" />
+  <tag k="name:ru" v="переулок Жасыл Саябак-223" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588254153" visible="true" version="1">
+  <nd ref="14442574695" />
+  <nd ref="2505674186" />
+  <tag k="access" v="private" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1588608008" visible="true" version="3">
+  <nd ref="10943846447" />
+  <nd ref="9911141316" />
+  <nd ref="13411167317" />
+  <nd ref="13411167320" />
+  <nd ref="9911141310" />
+  <nd ref="6878678601" />
+  <nd ref="13389140135" />
+  <nd ref="10943846416" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588608009" visible="true" version="3">
+  <nd ref="10943846415" />
+  <nd ref="6878674404" />
+  <nd ref="13411167313" />
+  <nd ref="13411167316" />
+  <nd ref="4382992189" />
+  <nd ref="4958326781" />
+  <nd ref="13389140131" />
+  <nd ref="10943846446" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588841181" visible="true" version="1">
+  <nd ref="13896300710" />
+  <nd ref="2505673145" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="6" />
+  <tag k="lanes:backward" v="3" />
+  <tag k="lanes:forward" v="3" />
+  <tag k="name" v="Жошы Хан көшесі" />
+  <tag k="name:en" v="Zhoshy Khan street" />
+  <tag k="name:ru" v="улица Жошы Хана" />
+  <tag k="old_name" v="Е-809 көшесі" />
+  <tag k="old_name:ru" v="улица Е-809" />
+ </way>
+ <way id="1588945150" visible="true" version="1">
+  <nd ref="1773430682" />
+  <nd ref="6528175167" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588945151" visible="true" version="1">
+  <nd ref="6528221686" />
+  <nd ref="1773372178" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588945152" visible="true" version="1">
+  <nd ref="1773372179" />
+  <nd ref="6528219686" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588945153" visible="true" version="1">
+  <nd ref="6528175176" />
+  <nd ref="1773372179" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="2" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588945154" visible="true" version="2">
+  <nd ref="1773372178" />
+  <nd ref="6528175173" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588945155" visible="true" version="2">
+  <nd ref="6528175170" />
+  <nd ref="1773372182" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588945156" visible="true" version="1">
+  <nd ref="1773372182" />
+  <nd ref="6528221685" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="3" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1588945157" visible="true" version="1">
+  <nd ref="6528219687" />
+  <nd ref="1773430682" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="6" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1591348554" visible="true" version="1">
+  <nd ref="3311899153" />
+  <nd ref="6528198378" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk" v="no" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1591348555" visible="true" version="1">
+  <nd ref="6528202278" />
+  <nd ref="3311899153" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1591348556" visible="true" version="1">
+  <nd ref="3311899154" />
+  <nd ref="6528202279" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="6" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk" v="no" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1591348557" visible="true" version="1">
+  <nd ref="6528198379" />
+  <nd ref="3311899154" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="alt_name" v="Мәңгілік ели" />
+  <tag k="highway" v="secondary" />
+  <tag k="lanes" v="6" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:en" v="Mangilik El Avenue" />
+  <tag k="name:es" v="Avenida Mangilik El" />
+  <tag k="name:kk" v="Мәңгілік Ел даңғылы" />
+  <tag k="name:ru" v="проспект Мангилик Ел" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk" v="no" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1591348558" visible="true" version="1">
+  <nd ref="6528177222" />
+  <nd ref="3311899153" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="sidewalk:both" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1591348559" visible="true" version="1">
+  <nd ref="3311899154" />
+  <nd ref="14464995853" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="unclassified" />
+  <tag k="lane_markings" v="yes" />
+  <tag k="lanes" v="4" />
+  <tag k="lanes:backward" v="2" />
+  <tag k="lanes:forward" v="2" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Әбіш Кекілбайұлы көшесі" />
+  <tag k="name:en" v="Abish Kekilbaiuly Street" />
+  <tag k="name:ru" v="улица Абиша Кекильбаева" />
+  <tag k="sidewalk:both" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1592842866" visible="true" version="1">
+  <nd ref="6512858530" />
+  <nd ref="2641042246" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+ </way>
+ <way id="1592842867" visible="true" version="1">
+  <nd ref="6531738126" />
+  <nd ref="4958376495" />
+  <nd ref="10973384716" />
+  <nd ref="2506348929" />
+  <nd ref="13389139829" />
+  <nd ref="6528175170" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1592842868" visible="true" version="1">
+  <nd ref="10943846446" />
+  <nd ref="4382872222" />
+  <nd ref="6531738126" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1592842869" visible="true" version="1">
+  <nd ref="6531725668" />
+  <nd ref="4382872221" />
+  <nd ref="10943846447" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="sidewalk:right" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1592842870" visible="true" version="1">
+  <nd ref="6528175167" />
+  <nd ref="2506348923" />
+  <nd ref="10973384709" />
+  <nd ref="2506348915" />
+  <nd ref="13389140134" />
+  <nd ref="6531725668" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="secondary" />
+  <tag k="maxspeed" v="60" />
+  <tag k="name" v="Ұлы Дала даңғылы" />
+  <tag k="name:en" v="Uly Dala Avenue" />
+  <tag k="name:kk" v="Ұлы Дала даңғылы" />
+  <tag k="name:ru" v="проспект Улы Дала" />
+  <tag k="oneway" v="yes" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1592842871" visible="true" version="1">
+  <nd ref="13389140132" />
+  <nd ref="4958326769" />
+  <nd ref="9879298163" />
+  <nd ref="4958326774" />
+  <nd ref="4958326775" />
+  <nd ref="8087530293" />
+  <nd ref="7851496886" />
+  <nd ref="8087530298" />
+  <nd ref="7851472484" />
+  <nd ref="9879298160" />
+  <nd ref="7851472482" />
+  <nd ref="5281680461" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:en" v="Alikhan Bokeikhan Street" />
+  <tag k="name:kk" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:ru" v="улица Алихана Бокейхана" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <way id="1592842872" visible="true" version="1">
+  <nd ref="13389140133" />
+  <nd ref="4382872221" />
+  <nd ref="4382872222" />
+  <nd ref="13389140132" />
+  <tag k="addr:city" v="Астана" />
+  <tag k="addr:country" v="KZ" />
+  <tag k="highway" v="residential" />
+  <tag k="name" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:en" v="Alikhan Bokeikhan Street" />
+  <tag k="name:kk" v="Әлихан Бөкейхан көшесі" />
+  <tag k="name:ru" v="улица Алихана Бокейхана" />
+  <tag k="sidewalk:both" v="separate" />
+  <tag k="surface" v="asphalt" />
+ </way>
+ <relation id="7338590" visible="true" version="7">
+  <member type="node" ref="1773372178" role="via" />
+  <member type="way" ref="1588945154" role="to" />
+  <member type="way" ref="1588945151" role="from" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="7338591" visible="true" version="4">
+  <member type="node" ref="1773372182" role="via" />
+  <member type="way" ref="1588945156" role="to" />
+  <member type="way" ref="1588945155" role="from" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="7338592" visible="true" version="5">
+  <member type="node" ref="1773430682" role="via" />
+  <member type="way" ref="1588945157" role="from" />
+  <member type="way" ref="1588945150" role="to" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="7338593" visible="true" version="4">
+  <member type="node" ref="1773372179" role="via" />
+  <member type="way" ref="1588945153" role="from" />
+  <member type="way" ref="1588945152" role="to" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="8449184" visible="true" version="2">
+  <member type="way" ref="1531638142" role="from" />
+  <member type="node" ref="1765279449" role="via" />
+  <member type="way" ref="487901822" role="to" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19779733" visible="true" version="1">
+  <member type="way" ref="1446612884" role="from" />
+  <member type="node" ref="3513966418" role="via" />
+  <member type="way" ref="344642873" role="to" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19779734" visible="true" version="2">
+  <member type="node" ref="3513966417" role="via" />
+  <member type="way" ref="1154972681" role="to" />
+  <member type="way" ref="1557637896" role="from" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19779735" visible="true" version="2">
+  <member type="way" ref="1446612883" role="from" />
+  <member type="node" ref="3513966417" role="via" />
+  <member type="way" ref="1557637896" role="to" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="19779736" visible="true" version="1">
+  <member type="way" ref="344642873" role="from" />
+  <member type="node" ref="3513966418" role="via" />
+  <member type="way" ref="735043818" role="to" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779240" visible="true" version="2">
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="1588608006" role="from" />
+  <member type="way" ref="1588608006" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779241" visible="true" version="2">
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="734496267" role="to" />
+  <member type="way" ref="1588608006" role="from" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779242" visible="true" version="1">
+  <member type="way" ref="1524615070" role="from" />
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="1524615070" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779243" visible="true" version="1">
+  <member type="way" ref="1524615070" role="from" />
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="515588845" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779244" visible="true" version="2">
+  <member type="way" ref="1524615069" role="from" />
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="1588608006" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779245" visible="true" version="1">
+  <member type="way" ref="1524615069" role="from" />
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="734496267" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779246" visible="true" version="1">
+  <member type="way" ref="515588845" role="from" />
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="515588845" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779247" visible="true" version="2">
+  <member type="way" ref="515588845" role="from" />
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="1588608006" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779248" visible="true" version="1">
+  <member type="way" ref="515588845" role="from" />
+  <member type="node" ref="6878678587" role="via" />
+  <member type="way" ref="734496267" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779249" visible="true" version="1">
+  <member type="way" ref="751803094" role="from" />
+  <member type="node" ref="2505673145" role="via" />
+  <member type="way" ref="1524615070" role="to" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779250" visible="true" version="2">
+  <member type="node" ref="2505673145" role="via" />
+  <member type="way" ref="1524615070" role="to" />
+  <member type="way" ref="1588841181" role="from" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779251" visible="true" version="1">
+  <member type="way" ref="1524615070" role="from" />
+  <member type="node" ref="2505673145" role="via" />
+  <member type="way" ref="1524615070" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779252" visible="true" version="2">
+  <member type="node" ref="2505673145" role="via" />
+  <member type="way" ref="1588254151" role="from" />
+  <member type="way" ref="1588254151" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779253" visible="true" version="2">
+  <member type="node" ref="2505673145" role="via" />
+  <member type="way" ref="1524615070" role="to" />
+  <member type="way" ref="1588254151" role="from" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779257" visible="true" version="1">
+  <member type="way" ref="1077477602" role="from" />
+  <member type="node" ref="9879298208" role="via" />
+  <member type="way" ref="1524615075" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779258" visible="true" version="1">
+  <member type="way" ref="1524615104" role="from" />
+  <member type="node" ref="9879298208" role="via" />
+  <member type="way" ref="1524615104" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779264" visible="true" version="2">
+  <member type="way" ref="751803097" role="from" />
+  <member type="node" ref="7028012250" role="via" />
+  <member type="way" ref="1588841184" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779265" visible="true" version="1">
+  <member type="way" ref="751803097" role="from" />
+  <member type="node" ref="7028012250" role="via" />
+  <member type="way" ref="751803096" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779266" visible="true" version="1">
+  <member type="way" ref="1524615074" role="from" />
+  <member type="node" ref="7028012250" role="via" />
+  <member type="way" ref="1524615074" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779293" visible="true" version="2">
+  <member type="way" ref="693711294" role="from" />
+  <member type="node" ref="6512924219" role="via" />
+  <member type="way" ref="1531638143" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779294" visible="true" version="1">
+  <member type="way" ref="1524615101" role="from" />
+  <member type="node" ref="6512924219" role="via" />
+  <member type="way" ref="1524615101" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779297" visible="true" version="1">
+  <member type="way" ref="1348755712" role="from" />
+  <member type="node" ref="6528231831" role="via" />
+  <member type="way" ref="1348755712" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779299" visible="true" version="1">
+  <member type="way" ref="1524615103" role="from" />
+  <member type="node" ref="13896300738" role="via" />
+  <member type="way" ref="1524615105" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779300" visible="true" version="1">
+  <member type="way" ref="1524615101" role="from" />
+  <member type="node" ref="13896300735" role="via" />
+  <member type="way" ref="1524615101" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779301" visible="true" version="1">
+  <member type="way" ref="1524615105" role="from" />
+  <member type="node" ref="13896300735" role="via" />
+  <member type="way" ref="1524615105" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779302" visible="true" version="1">
+  <member type="way" ref="1524615105" role="from" />
+  <member type="node" ref="13896300735" role="via" />
+  <member type="way" ref="1524615103" role="to" />
+  <tag k="restriction" v="no_left_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779303" visible="true" version="1">
+  <member type="way" ref="1524615105" role="from" />
+  <member type="node" ref="13896300738" role="via" />
+  <member type="way" ref="1524615105" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="20779304" visible="true" version="1">
+  <member type="way" ref="1524615104" role="from" />
+  <member type="node" ref="13896300738" role="via" />
+  <member type="way" ref="1524615104" role="to" />
+  <tag k="restriction" v="no_u_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="21021460" visible="true" version="2">
+  <member type="node" ref="3311899153" role="via" />
+  <member type="way" ref="693704752" role="to" />
+  <member type="way" ref="1591348558" role="from" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="21021461" visible="true" version="2">
+  <member type="node" ref="3311899154" role="via" />
+  <member type="way" ref="1591348559" role="to" />
+  <member type="way" ref="1591348557" role="from" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="21021462" visible="true" version="2">
+  <member type="node" ref="3311899153" role="via" />
+  <member type="way" ref="1591348558" role="to" />
+  <member type="way" ref="1591348555" role="from" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="21021463" visible="true" version="1">
+  <member type="way" ref="694993084" role="from" />
+  <member type="node" ref="6528231831" role="via" />
+  <member type="way" ref="1348755712" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="21021464" visible="true" version="1">
+  <member type="way" ref="1524615102" role="from" />
+  <member type="node" ref="6528231831" role="via" />
+  <member type="way" ref="1348755712" role="to" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="21401618" visible="true" version="1">
+  <member type="way" ref="501197215" role="from" />
+  <member type="node" ref="5761276262" role="via" />
+  <member type="way" ref="1420033983" role="to" />
+  <tag k="restriction" v="no_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="22293399" visible="true" version="1">
+  <member type="way" ref="500122469" role="from" />
+  <member type="way" ref="1585002702" role="to" />
+  <member type="node" ref="14420822341" role="via" />
+  <tag k="restriction" v="only_straight_on" />
+  <tag k="type" v="restriction" />
+ </relation>
+ <relation id="22293400" visible="true" version="1">
+  <member type="way" ref="1585002704" role="from" />
+  <member type="way" ref="500122469" role="to" />
+  <member type="node" ref="14420822341" role="via" />
+  <tag k="restriction" v="only_right_turn" />
+  <tag k="type" v="restriction" />
+ </relation>
+</osm>

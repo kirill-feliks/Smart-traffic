@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import random
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Callable
 
 from .network import ALL_RED_S, YELLOW_S, Intersection
@@ -17,6 +17,35 @@ CYCLES_S = (60, 75, 90, 105, 120, 140)
 class Stage:
     state: str
     min_green: int
+    yellow: int = YELLOW_S
+    all_red: int = ALL_RED_S
+
+
+@dataclass(frozen=True)
+class SignalPlan:
+    """A real plan measured on site or supplied by the city."""
+
+    greens: list[int]
+    yellow: int = YELLOW_S
+    all_red: int = ALL_RED_S
+    min_green: list[int] | None = None  # e.g. pedestrian crossing times
+
+    def check(self, stage_count: int) -> None:
+        for name, values in (("greens", self.greens), ("min_green", self.min_green)):
+            if values is None:
+                continue
+            if not isinstance(values, list) or len(values) != stage_count:
+                raise ValueError(f"signal plan: {name} needs {stage_count} values, one per stage")
+            if any(type(v) is not int or v < 1 for v in values):
+                raise ValueError(f"signal plan: {name} must be whole positive seconds")
+        if type(self.yellow) is not int or type(self.all_red) is not int or self.yellow < 3 or self.all_red < 0:
+            raise ValueError("signal plan: yellow must be 3 s or more and all_red 0 s or more")
+
+    def apply(self, stage_list: list[Stage]) -> list[Stage]:
+        self.check(len(stage_list))
+        mins = self.min_green or [s.min_green for s in stage_list]
+        return [replace(s, min_green=m, yellow=self.yellow, all_red=self.all_red)
+                for s, m in zip(stage_list, mins)]
 
 
 @dataclass(frozen=True)
@@ -61,19 +90,21 @@ def stages(ix: Intersection) -> list[Stage]:
     return result
 
 
-def transition(cur: str, nxt: str) -> list[Phase]:
+def transition(cur: str, nxt: str, yellow_s: int = YELLOW_S, all_red_s: int = ALL_RED_S) -> list[Phase]:
     """Yellow then all-red for every movement that loses its green."""
     losing = [a in "Gg" and b not in "Gg" for a, b in zip(cur, nxt)]
     yellow = "".join("y" if lose else (a if a in "Gg" else "r") for a, lose in zip(cur, losing))
     red = "".join(a if a in "Gg" and b in "Gg" else "r" for a, b in zip(cur, nxt))
-    return [(YELLOW_S, yellow), (ALL_RED_S, red)]
+    return [(d, s) for d, s in ((yellow_s, yellow), (all_red_s, red)) if d > 0]
 
 
 def build_plan(stage_list: list[Stage], greens: list[int]) -> list[Phase]:
+    """Greens are used as given, so a real plan is reproduced exactly."""
     plan: list[Phase] = []
     for i, (stage, green) in enumerate(zip(stage_list, greens)):
-        plan.append((max(green, stage.min_green), stage.state))
-        plan += transition(stage.state, stage_list[(i + 1) % len(stage_list)].state)
+        plan.append((green, stage.state))
+        plan += transition(stage.state, stage_list[(i + 1) % len(stage_list)].state,
+                           stage.yellow, stage.all_red)
     return plan
 
 
@@ -84,7 +115,7 @@ def default_greens(ix: Intersection) -> list[int]:
 def split_cycle(cycle: int, weights: list[float], stage_list: list[Stage]) -> list[int]:
     """Give every stage its minimum, then share the rest of the cycle by weight."""
     mins = [s.min_green for s in stage_list]
-    spare = max(0, cycle - len(mins) * (YELLOW_S + ALL_RED_S) - sum(mins))
+    spare = max(0, cycle - sum(s.yellow + s.all_red for s in stage_list) - sum(mins))
     total = sum(weights) or 1.0
     return [m + round(spare * w / total) for m, w in zip(mins, weights)]
 

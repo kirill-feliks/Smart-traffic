@@ -10,7 +10,7 @@ from pathlib import Path
 from .demand import measured_rates, synthetic_rates
 from .metrics import RunMetrics, compare
 from .network import Intersection
-from .signals import (AdaptiveParams, build_plan, default_greens, search_fixed, stages)
+from .signals import (AdaptiveParams, SignalPlan, build_plan, default_greens, search_fixed, stages)
 from .simulate import Window, run_fixed_quick, run_full
 
 MODES = ("baseline", "optimized_fixed", "adaptive_traci", "adaptive_bus")
@@ -35,7 +35,7 @@ def cost(m: RunMetrics) -> float:
 
 
 def evaluate_peak(ix: Intersection, peak: str, cfg: Config, counts: Path | None = None,
-                  greens: list[int] | None = None) -> dict:
+                  real_plan: SignalPlan | None = None) -> dict:
     window = Window(cfg.warmup, cfg.warmup + cfg.steps)
     if counts:
         rates, end = measured_rates(ix, counts, cfg.warmup)
@@ -43,13 +43,15 @@ def evaluate_peak(ix: Intersection, peak: str, cfg: Config, counts: Path | None 
     else:
         rates = synthetic_rates(ix, peak, window.end, cfg.scale)
     stage_list = stages(ix)
-    base_greens = greens or default_greens(ix)
-    if len(base_greens) != len(stage_list):
-        raise ValueError(f"signal plan needs {len(stage_list)} green durations, got {len(base_greens)}")
+    if real_plan:
+        stage_list = real_plan.apply(stage_list)
+        base_greens = real_plan.greens
+    else:
+        base_greens = [max(g, s.min_green) for g, s in zip(default_greens(ix), stage_list)]
     train = [cfg.seed * 1000 + i for i in range(cfg.train_runs)]
     test = [cfg.seed * 1000 + 500 + i for i in range(cfg.runs)]
     base_plan = build_plan(stage_list, base_greens)
-    params: dict[str, object] = {"baseline_greens": [d for d, s in base_plan][::3]}
+    params: dict[str, object] = {"baseline_greens": list(base_greens)}
     results: dict[str, list[RunMetrics]] = {}
 
     with ProcessPoolExecutor(cfg.workers) as pool:

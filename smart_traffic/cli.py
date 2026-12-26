@@ -18,13 +18,16 @@ from . import pipeline, report
 from .demand import COUNT_COLUMNS
 from .network import (DEFAULT_SPEED_KMH, Intersection, Preset, add_left_pockets, apply_lanes, build_demo,
                       build_osm, describe)
-from .signals import default_greens, stages
+from .signals import SignalPlan, default_greens, stages
 
 PRESETS = {
     "demo": Preset("Учебный перекрёсток (не реальный)"),
     "turan": Preset("Туран / Улы Дала", (71.3870, 51.0950, 71.4030, 51.1052),
                     (("Тұран", "Туран"), ("Ұлы Дала", "Улы Дала")),
                     (("Тұран", 3), ("Ұлы Дала", 2))),
+    "mangilik-el": Preset("Мангилик Ел / Улы Дала", (71.4190, 51.0903, 71.4350, 51.1007),
+                          (("Мәңгілік Ел", "Мангилик Ел"), ("Ұлы Дала", "Улы Дала")),
+                          (("Мәңгілік Ел", 3), ("Ұлы Дала", 2))),
     "turan-orynbor": Preset("Туран / Орынбор", (71.3920, 51.1080, 71.4075, 51.1184),
                             (("Тұран", "Туран"), ("Орынбор",)), (("Тұран", 3), ("Орынбор", 2))),
     "turan-syganak": Preset("Туран / Сыганак", (71.3967, 51.1219, 71.4125, 51.1321),
@@ -131,7 +134,13 @@ def cmd_run(args: argparse.Namespace) -> None:
         runs=args.runs, steps=args.steps)
     modes = pipeline.MODES if args.mode == "all" else tuple(dict.fromkeys(("baseline", args.mode)))
     cfg = pipeline.Config(seed=args.seed, scale=args.scale, modes=modes, **quick)
-    greens = json.loads(Path(args.signal_plan).read_text())["greens"] if args.signal_plan else None
+    plan = None
+    if args.signal_plan:
+        try:
+            plan = SignalPlan(**json.loads(Path(args.signal_plan).read_text(encoding="utf-8")))
+        except TypeError as err:
+            raise ValueError(f"{args.signal_plan}: {err}") from None
+        plan.check(len(stages(ix)))
     warnings = []
     if args.preset == "demo" and not args.osm:
         warnings.append("Перекрёсток учебный. Эти цифры ничего не говорят о реальных улицах Астаны.")
@@ -139,10 +148,14 @@ def cmd_run(args: argparse.Namespace) -> None:
         warnings.append("Поток задан по файлу подсчёта. Модель не сверена с реальными очередями и временем проезда.")
     else:
         warnings.append("Поток машин синтетический: объёмы заданы допущением, а не измерены.")
-    if not greens:
+    if not plan:
         warnings.append("Исходный план светофора создан программой SUMO. Это не действующий план города, "
                         "поэтому улучшение относительно него не равно улучшению на дороге.")
-    warnings.append("Пешеходы не моделируются, для них задан минимальный зелёный 20 с. "
+    if plan and any(g < m for g, m in zip(plan.greens, plan.min_green or [s.min_green for s in stages(ix)])):
+        warnings.append("В заданном плане есть зелёный короче минимального. Исходный режим посчитан как есть, "
+                        "остальные режимы соблюдают минимум.")
+    ped = "задан минимальный зелёный из плана" if plan and plan.min_green else "задан минимальный зелёный 20 с"
+    warnings.append(f"Пешеходы не моделируются, для них {ped}. "
                     "Соседние светофоры не учитываются.")
     warnings += notes
     if args.demo:
@@ -152,12 +165,12 @@ def cmd_run(args: argparse.Namespace) -> None:
     results = []
     for peak in peaks:
         print(f"{peak}: running", flush=True)
-        r = pipeline.evaluate_peak(ix, peak, cfg, Path(args.counts) if args.counts else None, greens)
+        r = pipeline.evaluate_peak(ix, peak, cfg, Path(args.counts) if args.counts else None, plan)
         results.append(r)
         print("\n".join("  " + t for t in report.takeaways(r)), flush=True)
     version = subprocess.run([sumolib.checkBinary("sumo"), "--version"], capture_output=True, text=True)
     report.write_all({
-        "title": title, "real_plan": bool(greens), "tls_id": ix.tls_id, "warnings": warnings, "results": results,
+        "title": title, "real_plan": plan is not None, "tls_id": ix.tls_id, "warnings": warnings, "results": results,
         "sumo_version": version.stdout.split("\n")[0].split()[-1],
         "command": "python -m smart_traffic " + shlex.join(args.raw),
     }, Path(args.out))
@@ -192,7 +205,7 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--steps", type=int, default=3600, help="measured seconds")
         p.add_argument("--scale", type=float, default=1.0, help="multiply synthetic volumes")
         p.add_argument("--counts", help="CSV with measured turning counts")
-        p.add_argument("--signal-plan", help='JSON {"greens": [...]} with the real green durations')
+        p.add_argument("--signal-plan", help='JSON with the real plan: greens, yellow, all_red, min_green')
         p.add_argument("--demo", action="store_true", help="fast check with few short runs")
     args = parser.parse_args(raw)
     args.raw = raw
